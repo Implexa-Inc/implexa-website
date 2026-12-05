@@ -7,12 +7,12 @@ export function SiteHeader() {
         <Link
           href="/"
           className="flex items-center"
-          aria-label="implexa home"
+          aria-label="Tukido home"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/implexa-logo.svg"
-            alt="implexa"
+            src="/brand/tukido-logo-on-dark.svg"
+            alt="Tukido"
             className="h-7 w-auto"
             width={120}
             height={32}
@@ -29,7 +29,7 @@ export function SiteHeader() {
             href="/built-with-ai"
             className="px-3 py-1.5 text-zinc-400 hover:text-white transition-colors hidden sm:inline-block"
           >
-            Why Implexa
+            Why Tukido
           </Link>
           <Link
             href="/pricing"

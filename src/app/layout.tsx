@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     canonical: "/",
     types: {
       "application/rss+xml": [
-        { url: "/resources/feed.xml", title: "implexa resources" },
+        { url: "/resources/feed.xml", title: "Tukido resources" },
       ],
     },
   },

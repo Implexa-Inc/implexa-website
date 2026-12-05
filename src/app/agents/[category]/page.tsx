@@ -47,7 +47,7 @@ function hubFaq(category: string) {
     {
       question: "What plan do I need?",
       answer:
-        "Any paid Claude (Pro or Max) or Codex/ChatGPT plan that includes agent runs. You install Implexa once, describe the job in a sentence, and it runs on your plan's included capacity.",
+        "Any paid Claude (Pro or Max) or Codex/ChatGPT plan that includes agent runs. You install Tukido once, describe the job in a sentence, and it runs on your plan's included capacity.",
     },
   ];
 }

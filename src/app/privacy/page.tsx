@@ -25,16 +25,16 @@ const LAST_UPDATED = "May 27, 2026";
 export const metadata: Metadata = {
   title: "Privacy policy",
   description:
-    "What Implexa collects, how we use it, who we share with, and how to get your data back. Plain-English privacy policy, last updated " +
+    "What Tukido collects, how we use it, who we share with, and how to get your data back. Plain-English privacy policy, last updated " +
     LAST_UPDATED +
     ".",
   alternates: { canonical: "/privacy" },
   openGraph: {
     type: "website",
     url: absoluteUrl("/privacy"),
-    title: "Privacy policy | implexa",
+    title: "Privacy policy | Tukido",
     description:
-      "What Implexa collects, how we use it, who we share with, and how to get your data back.",
+      "What Tukido collects, how we use it, who we share with, and how to get your data back.",
     images: [DEFAULT_OG_IMAGE],
   },
   robots: { index: true, follow: true },
@@ -66,7 +66,7 @@ export default function PrivacyPage() {
         <Section title="The short version">
           <ul className="list-disc pl-6 space-y-2 text-zinc-300 leading-relaxed">
             <li>
-              We collect what we need to run Implexa: your email and name on
+              We collect what we need to run Tukido: your email and name on
               signup, plus telemetry about how you use the plugin (tool
               calls, applied skills, outcomes).
             </li>
@@ -110,7 +110,7 @@ export default function PrivacyPage() {
           </Subsection>
 
           <Subsection title="Telemetry from the plugin">
-            <p>When the Implexa plugin runs in your Claude Code or Codex session, we record:</p>
+            <p>When the Tukido plugin runs in your Claude Code or Codex session, we record:</p>
             <ul className="list-disc pl-6 space-y-1 mt-2">
               <li>Which slash commands you invoke (e.g. /implexa:run)</li>
               <li>Which skills you apply, and whether they succeed or fail</li>
@@ -134,7 +134,7 @@ export default function PrivacyPage() {
 
           <Subsection title="Prompt context for skill recommendations">
             <p>
-              When you submit a prompt in Claude Code with implexa active, the
+              When you submit a prompt in Claude Code with Tukido active, the
               plugin sends the prompt text to our backend so we can recommend
               a matching skill. Specifically:
             </p>
@@ -158,7 +158,7 @@ export default function PrivacyPage() {
 
           <Subsection title="Work signatures (opt-in, off by default)">
             <p>
-              You can optionally allow implexa to build a "work signature":
+              You can optionally allow Tukido to build a "work signature":
               an embedded representation of your work patterns across tools
               and skills over time. This signature improves recommendation
               quality, especially for ambiguous queries.
@@ -207,7 +207,7 @@ export default function PrivacyPage() {
 
         <Section title="Who we share data with (sub-processors)">
           <p>
-            Implexa runs on a small number of trusted infrastructure vendors.
+            Tukido runs on a small number of trusted infrastructure vendors.
             Each receives the minimum data needed to deliver their service:
           </p>
           <div className="overflow-x-auto mt-4">
@@ -321,7 +321,7 @@ export default function PrivacyPage() {
 
         <Section title="Children">
           <p>
-            Implexa is not directed at children under 16. We do not knowingly
+            Tukido is not directed at children under 16. We do not knowingly
             collect data from minors. If you are a parent or guardian and
             think we have data on your child, email{" "}
             <a
@@ -336,7 +336,7 @@ export default function PrivacyPage() {
 
         <Section title="International transfers">
           <p>
-            Implexa is based in the United States. If you use the product from
+            Implexa Inc. is based in the United States. If you use the product from
             outside the US, your data is transferred to and processed in the
             US. For EU and UK users, this transfer relies on Standard
             Contractual Clauses (SCCs) approved by the European Commission.

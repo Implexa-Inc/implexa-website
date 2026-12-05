@@ -21,7 +21,7 @@ import { absoluteUrl, DEFAULT_OG_IMAGE } from "@/lib/site";
 
 const TITLE = "Built with AI? Let AI run the business around it";
 const DESCRIPTION =
-  "You built the app with AI. Now let Implexa run the marketing, outreach, support, and reports around it. Describe each job once and an agent runs it every morning, free on the Claude or Codex plan you already pay for.";
+  "You built the app with AI. Now let Tukido run the marketing, outreach, support, and reports around it. Describe each job once and an agent runs it every morning, free on the Claude or Codex plan you already pay for.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -161,7 +161,7 @@ export default function BuiltWithAiPage() {
             <p className="text-base sm:text-lg text-zinc-400 leading-relaxed">
               You already pay for Claude or Codex. Everyone else resells you the
               same lab APIs at a markup, then bills you for the usage on top.
-              Implexa runs on the subscription you already own, so your agents
+              Tukido runs on the subscription you already own, so your agents
               are free. Build as many as your business needs.
             </p>
           </div>
@@ -194,7 +194,7 @@ export default function BuiltWithAiPage() {
               },
               {
                 n: "2",
-                title: "Implexa builds the agent",
+                title: "Tukido builds the agent",
                 body: "It picks the steps, the schedule, and the fallbacks so it runs unattended without stalling.",
               },
               {

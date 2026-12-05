@@ -49,7 +49,7 @@ const SCRIPTS: Script[] = [
     id: "daily-reel",
     label: "Daily Instagram Reel",
     steps: [
-      { mode: "prompt", text: "Implexa, build and post my daily Instagram Reel" },
+      { mode: "prompt", text: "Tukido, build and post my daily Instagram Reel" },
       {
         mode: "answer",
         text:
@@ -75,7 +75,7 @@ const SCRIPTS: Script[] = [
     id: "daily-seo",
     label: "Daily SEO improvements",
     steps: [
-      { mode: "prompt", text: "Implexa, improve my SEO daily and email me what changed" },
+      { mode: "prompt", text: "Tukido, improve my SEO daily and email me what changed" },
       {
         mode: "answer",
         text:
@@ -95,7 +95,7 @@ const SCRIPTS: Script[] = [
     id: "competitor-watch",
     label: "Competitor watch",
     steps: [
-      { mode: "prompt", text: "Implexa, watch my competitors and flag pricing changes" },
+      { mode: "prompt", text: "Tukido, watch my competitors and flag pricing changes" },
       {
         mode: "answer",
         text: "💡 Built. It checks their pages daily and only pings you on a real change.",

@@ -1,21 +1,8 @@
-# Implexa Logo System
+# Tukido logos
 
-Generated logo variants for implexa.ai using the existing brand tokens:
+- `tukido-logo-on-dark.svg` is the wordmark for dark backgrounds.
+- `tukido-logo.svg` is the wordmark for light backgrounds.
+- `/icon.svg` is the app icon served by the website.
+- `logo-preview.html` shows the current variants.
 
-- Warm dark base: `#0A0805`
-- Surface: `#15110C`
-- Foreground: `#FAFAF8`
-- Emerald signal: `#10B981` / `#34D399`
-- Flame action: `#FF8A3C`
-
-## Files
-
-- `implexa-wordmark-dark.svg`: wordmark for dark backgrounds.
-- `implexa-wordmark-light.svg`: wordmark for light backgrounds.
-- `implexa-mark.svg`: square app/social mark.
-- `implexa-lockup-dark.svg`: mark plus wordmark for dark backgrounds.
-- `implexa-lockup-light.svg`: mark plus wordmark for light backgrounds.
-- `implexa-social-card.svg`: 1200x630 social preview artwork.
-- `logo-preview.html`: local preview sheet.
-
-The wordmark intentionally uses a dotless `ı` so the emerald signal dot can be positioned as a brand node.
+Earlier artwork remains at its original URLs for existing references.

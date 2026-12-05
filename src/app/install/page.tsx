@@ -9,10 +9,10 @@ const DASHBOARD_URL = "https://app.implexa.ai";
 // (Apple Silicon + Intel), signed + notarized. Hosted on the public releases repo
 // so the desktop source stays private.
 const MAC_DOWNLOAD_URL =
-  "https://github.com/Implexa-Inc/implexa-releases/releases/latest/download/Implexa-universal.dmg";
+  "https://app.implexa.ai/download/macos";
 
 export const metadata: Metadata = {
-  title: "Get started with Implexa",
+  title: "Get started",
   description:
     "Download the one-click macOS app to build and run AI agents in your own Claude or Codex. Free, on the plan you already pay for. Windows, Linux, and terminal users can connect with one command.",
   alternates: { canonical: "/install" },
@@ -26,12 +26,12 @@ const AFTER = [
   {
     n: "1",
     title: "Open the app",
-    body: "It signs you in and connects Implexa to your own Claude or Codex. Nothing to paste.",
+    body: "It signs you in and connects Tukido to your own Claude or Codex. Nothing to paste.",
   },
   {
     n: "2",
     title: "Describe a job",
-    body: "Say what you want done in one sentence. Implexa builds the agent inside your own AI.",
+    body: "Say what you want done in one sentence. Tukido builds the agent inside your own AI.",
   },
   {
     n: "3",
@@ -102,7 +102,7 @@ export default function InstallPage() {
           <div className="px-5 pb-5 pt-1 border-t border-zinc-800 space-y-5">
             <p className="text-sm text-zinc-400">
               Paste one command into your own Claude Code or Codex. It installs
-              the Implexa plugin and creates your free account on sign-in. Fully
+              the Tukido plugin and creates your free account on sign-in. Fully
               quit and relaunch to pick up the new tools.
             </p>
 

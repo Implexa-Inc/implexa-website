@@ -68,7 +68,7 @@ const TOC: ReadonlyArray<{ id: string; label: string }> = [
   { id: "run", label: "How skills run" },
   { id: "share", label: "Sharing skills with your team" },
   { id: "works", label: "What makes a skill actually work" },
-  { id: "install", label: "Install Implexa to record your first skill" },
+  { id: "install", label: "Install Tukido to record your first skill" },
   { id: "faq", label: "FAQ" },
 ] as const;
 
@@ -376,7 +376,7 @@ Trigger when the user mentions an upcoming meeting with a named company.
                 most authors leave out.
               </p>
               <p>
-                This is what <Link href="/" className="text-white underline decoration-zinc-600 hover:decoration-white">Implexa</Link> does.
+                This is what <Link href="/" className="text-white underline decoration-zinc-600 hover:decoration-white">Tukido</Link> does.
                 We call the captured layer <strong className="text-white">decision traces</strong>: the visible tool calls{" "}
                 <em>plus</em> the interview-extracted rationale behind each branch. It&apos;s the difference between
                 a skill that handles your happy path and a skill that knows what to do when the input doesn&apos;t match.
@@ -449,7 +449,7 @@ Trigger when the user mentions an upcoming meeting with a named company.
                   <strong className="text-white">Paste in Slack</strong>: works once, becomes stale immediately
                 </li>
                 <li>
-                  <strong className="text-white">Use a skill-graph host</strong>: what Implexa provides.
+                  <strong className="text-white">Use a skill-graph host</strong>: what Tukido provides.
                   Skills get a shareable link, your org sees them in a library, every run reports outcome
                   data back so you can see which skills are working
                 </li>
@@ -498,7 +498,7 @@ Trigger when the user mentions an upcoming meeting with a named company.
               </p>
             </Section>
 
-            <Section id="install" title="Install Implexa to record your first skill">
+            <Section id="install" title="Install Tukido to record your first skill">
               <pre className="bg-zinc-950 border border-zinc-900 rounded-lg p-4 text-sm font-mono overflow-x-auto leading-relaxed">
                 <span className="text-zinc-600">$</span>{" "}
                 <span className="text-emerald-400">curl</span> -fsSL{" "}
@@ -569,7 +569,7 @@ Trigger when the user mentions an upcoming meeting with a named company.
               </h3>
               <p>
                 Yes. Either commit the skill to a public repo and share the path, or use a skill-graph
-                host (like Implexa) that gives each skill its own shareable link.
+                host (like Tukido) that gives each skill its own shareable link.
               </p>
 
               <h3 className="text-base font-semibold text-white mt-6 mb-2">
@@ -600,7 +600,7 @@ Trigger when the user mentions an upcoming meeting with a named company.
                 <code className="text-zinc-200 bg-zinc-900 px-1.5 py-0.5 rounded text-[0.875em]">SKILL.md</code>.
                 It&apos;s a description-first approach: you tell it what the workflow is.{" "}
                 <Link href="/blog/how-to-create-a-claude-skill" className="text-white underline decoration-zinc-600 hover:decoration-white">
-                  Implexa
+                  Tukido
                 </Link>{" "}
                 is a demonstration-first approach: you do the workflow once and the capture layer plus
                 interview produce the skill.

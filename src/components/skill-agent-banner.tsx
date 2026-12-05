@@ -38,10 +38,10 @@ export function SkillAgentBanner({ skillName }: { skillName: string }) {
             Do more with this skill
           </div>
           <p className="text-base font-semibold text-white sm:text-lg">
-            Create multi-step agents using this skill at Implexa
+            Create multi-step agents using this skill at Tukido
           </p>
           <p className="mt-0.5 text-sm text-zinc-400">
-            Implexa builds skills like this into agents that run on a schedule
+            Tukido builds skills like this into agents that run on a schedule
             inside your own Claude or Codex, as you, free.
           </p>
         </div>

@@ -132,21 +132,21 @@ function buildAgentFaqs(
     answer: w.prerequisites
       ? w.prerequisites
       : caps.length > 0
-        ? `Install Implexa into your Claude or Codex, then connect ${caps.join(
+        ? `Install Tukido into your Claude or Codex, then connect ${caps.join(
             " and ",
-          )} so it can gather its own data and deliver hands-free. Implexa never touches your accounts or credentials.`
-        : "Just Implexa installed in your Claude or Codex. There are no fragile integrations to wire up, and Implexa never touches your accounts, passwords, or the contents of your work.",
+          )} so it can gather its own data and deliver hands-free. Tukido never touches your accounts or credentials.`
+        : "Just Tukido installed in your Claude or Codex. There are no fragile integrations to wire up, and Tukido never touches your accounts, passwords, or the contents of your work.",
   });
 
   faqs.push({
     question: `Does the ${name} agent use my data? Is it private?`,
     answer:
-      "It runs as you, on your own machine, on your real data. The model runs inside your own Claude or Codex, so Implexa never sees your data, accounts, or credentials. Your agent's memory is yours and travels with you across Claude, Codex, and whatever comes next.",
+      "It runs as you, on your own machine, on your real data. The model runs inside your own Claude or Codex, so Tukido never sees your data, accounts, or credentials. Your agent's memory is yours and travels with you across Claude, Codex, and whatever comes next.",
   });
 
   faqs.push({
     question: `How do I build the ${name} agent?`,
-    answer: `Install Implexa into your Claude or Codex, then say "build the ${name} agent" and approve the schedule. Implexa assembles the ${
+    answer: `Install Tukido into your Claude or Codex, then say "build the ${name} agent" and approve the schedule. Tukido assembles the ${
       w.steps.length
     } steps${
       boundCount > 0 ? ` (${boundCount} from verified skills)` : ""
@@ -637,7 +637,7 @@ export default async function WorkflowDetailPage(props: {
             explicitly "not run on your data" (locked honesty guardrail).
             Day 3-4: an authored (backend-supplied) example is editorial --
             written by a human to show the deliverable's real shape -- NOT
-            claimed as a captured real run (Implexa doesn't have one to show
+            claimed as a captured real run (Tukido doesn't have one to show
             for these pages yet; see the plan's requirement #4, "an editorial
             example is allowed when clearly labelled"). "sample deliverable"
             was the pre-Day-3-4 label and implied an actual captured
@@ -815,10 +815,10 @@ export default async function WorkflowDetailPage(props: {
         <Card className="bg-zinc-950 border-zinc-800 mb-8">
           <CardContent className="p-5">
             <h2 className="text-base font-medium text-white mb-1">
-              Run this agent in Implexa, on your own Claude or Codex, free
+              Run this agent in Tukido, on your own Claude or Codex, free
             </h2>
             <p className="text-sm text-zinc-400 mb-4">
-              Get the Implexa app (or connect your Claude Code / Codex), then say{" "}
+              Get the Tukido app (or connect your Claude Code / Codex), then say{" "}
               <span className="text-zinc-200 font-mono text-xs bg-zinc-900 px-1.5 py-0.5 rounded">
                 build the {w.name} agent
               </span>{" "}
@@ -836,7 +836,7 @@ export default async function WorkflowDetailPage(props: {
               href={`${DASHBOARD_URL}/signup?intent=${encodeURIComponent(`build the ${w.name} agent`)}`}
               className="inline-flex items-center justify-center rounded-md bg-white text-black px-5 py-2.5 text-sm font-semibold hover:bg-zinc-200 transition-colors"
             >
-              Run this agent in Implexa &rarr;
+              Run this agent in Tukido &rarr;
             </a>
           </CardContent>
         </Card>
@@ -895,7 +895,7 @@ export default async function WorkflowDetailPage(props: {
                 ))}
               </ul>
               <p className="mt-3 text-xs text-zinc-600">
-                Implexa assembles public best-practice into runnable agents and
+                Tukido assembles public best-practice into runnable agents and
                 credits the sources it drew from.
               </p>
             </div>

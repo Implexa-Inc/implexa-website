@@ -16,14 +16,14 @@ const HELLO_EMAIL = "hello@implexa.ai";
 export const metadata: Metadata = {
   title: "contact",
   description:
-    "get in touch with the implexa team. founder@implexa.ai for direct, hello@implexa.ai for general, or open an issue on github.",
+    "get in touch with the Tukido team. founder@implexa.ai for direct, hello@implexa.ai for general, or open an issue on github.",
   alternates: { canonical: "/contact" },
   openGraph: {
     type: "website",
     url: absoluteUrl("/contact"),
-    title: "contact | implexa",
+    title: "contact | Tukido",
     description:
-      "get in touch with the implexa team via email or github.",
+      "get in touch with the Tukido team via email or github.",
     images: [DEFAULT_OG_IMAGE],
   },
 };
