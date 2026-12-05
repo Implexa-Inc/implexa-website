@@ -30,12 +30,12 @@ import { CATEGORIES } from "@/lib/placeholder-data";
 // variant (e.g. ?utm=x). Title + description come from layout.tsx defaults
 // (src/lib/site.ts), which now carry the locked agents positioning.
 export const metadata: Metadata = {
-  title: "Implexa: build and run powerful agents, free",
+  title: "Tukido: build and run powerful agents, free",
   description:
-    "Build and run powerful AI agents for free, in your own Claude or Codex, from a single sentence. You don't need to be a developer. Implexa is the AI manager that builds, schedules, and runs your agents on the plan you already pay for.",
+    "Build and run powerful AI agents for free, in your own Claude or Codex, from a single sentence. You don't need to be a developer. Tukido is the AI manager that builds, schedules, and runs your agents on the plan you already pay for.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Implexa: build and run powerful agents, free",
+    title: "Tukido: build and run powerful agents, free",
     description:
       "Build and run powerful AI agents for free, in your own Claude or Codex, from a single sentence. No developer needed.",
   },
@@ -216,7 +216,7 @@ export default async function HomePage() {
             {[
               "Works with the Claude or Codex subscription you already have",
               "No new tools, no API integrations to wire up",
-              "You describe the job. Implexa builds and runs the agent for you.",
+              "You describe the job. Tukido builds and runs the agent for you.",
             ].map((t) => (
               <li
                 key={t}
@@ -265,7 +265,7 @@ export default async function HomePage() {
               </h2>
               <p className="text-base sm:text-lg text-zinc-400 leading-relaxed">
                 Your Claude or Codex plan can run agents all day, but you only
-                touch it when you sit down to chat. Implexa puts the rest of it
+                touch it when you sit down to chat. Tukido puts the rest of it
                 to work. Every other agent product is a wrapper: it resells you
                 someone else&apos;s AI at a markup and meters every run on top.
                 We never run the AI at all, yours does, so your agents are free.
@@ -286,7 +286,7 @@ export default async function HomePage() {
               </div>
               <div className="rounded-lg border border-emerald-900/40 bg-emerald-500/5 p-6">
                 <div className="text-xs text-emerald-300 mb-2 font-mono uppercase tracking-wider">
-                  implexa
+                  Tukido
                 </div>
                 <p className="text-sm text-zinc-300 leading-relaxed">
                   Your agents run on the Claude or Codex plan you already bought.
@@ -326,11 +326,11 @@ export default async function HomePage() {
               </div>
               <p className="text-base sm:text-lg text-zinc-300 leading-relaxed">
                 Before Ikea, furniture meant hiring an expert. Ikea made it
-                something anyone could put together. Implexa goes one step
+                something anyone could put together. Tukido goes one step
                 further: you do not even assemble it. You describe the job in a
                 sentence, and your AI agent manager builds it, runs it on a
                 schedule, and sharpens it over time. You manage one thing,
-                Implexa. It manages the agents.
+                Tukido. It manages the agents.
               </p>
             </div>
 
@@ -341,7 +341,7 @@ export default async function HomePage() {
               </h3>
               <p className="text-sm sm:text-base text-zinc-400 leading-relaxed">
                 Yes. We are not a wrapper sitting on top of someone else&apos;s
-                LLM. Builders like you already pay for Claude or Codex. Implexa
+                LLM. Builders like you already pay for Claude or Codex. Tukido
                 just helps you get the full value of what you already pay for, so
                 there is no second AI bill and no per-run charge. It does need a
                 paid Claude or Codex plan, because that is where your agents run.
@@ -387,7 +387,7 @@ export default async function HomePage() {
               },
               {
                 n: "2",
-                title: "Implexa builds the agent",
+                title: "Tukido builds the agent",
                 body: "It picks the steps, the schedule, and the tools, and sets up the fallbacks so it does not stall.",
               },
               {
@@ -528,7 +528,7 @@ export default async function HomePage() {
         <section className="mx-auto max-w-5xl px-4 sm:px-6 py-24">
           <div className="text-center mb-14">
             <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-white mb-4">
-              Why Implexa
+              Why Tukido
             </h2>
             <p className="text-lg text-zinc-400 max-w-2xl mx-auto leading-relaxed">
               The things only a vendor-neutral manager that runs on your own plan
@@ -618,7 +618,7 @@ export default async function HomePage() {
             </h2>
             <p className="text-base text-zinc-400 leading-relaxed">
               Under the hood, every agent is assembled from skills, the indexed,
-              graded, cross-vendor building blocks of what AI can do. Implexa
+              graded, cross-vendor building blocks of what AI can do. Tukido
               picks the right ones for you. You can browse the index too.
             </p>
           </div>

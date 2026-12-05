@@ -44,12 +44,12 @@ const ENTERPRISE_FEATURES = [
 export const metadata: Metadata = {
   title: "Pricing",
   description:
-    "Implexa is free for one person, forever: build, run, and manage unlimited agents on the Claude or Codex plan you already pay for. Team for shared agents across a workspace. Enterprise for SSO, audit, and on-prem.",
+    "Tukido is free for one person, forever: build, run, and manage unlimited agents on the Claude or Codex plan you already pay for. Team for shared agents across a workspace. Enterprise for SSO, audit, and on-prem.",
   alternates: { canonical: "/pricing" },
   openGraph: {
     type: "website",
     url: absoluteUrl("/pricing"),
-    title: "Pricing | Implexa",
+    title: "Pricing | Tukido",
     description:
       "Free forever for one person: unlimited agents on your own Claude or Codex plan. Team for shared agents. Enterprise for SSO + on-prem.",
     images: [DEFAULT_OG_IMAGE],
@@ -63,14 +63,14 @@ function jsonLdOffers(): string {
       {
         "@type": "Offer",
         "@id": absoluteUrl("/pricing#free"),
-        "name": "Implexa Free",
+        "name": "Tukido Free",
         "price": "0",
         "priceCurrency": "USD",
         "category": "free",
         "url": `${DASHBOARD_URL}/signup?plan=free`,
         "itemOffered": {
           "@type": "Service",
-          "name": "Implexa Free",
+          "name": "Tukido Free",
           "description":
             "Build, run, schedule, and manage unlimited agents inside your own Claude Code or Codex. Free forever for one person.",
         },
@@ -78,14 +78,14 @@ function jsonLdOffers(): string {
       {
         "@type": "Offer",
         "@id": absoluteUrl("/pricing#team"),
-        "name": "Implexa Team",
+        "name": "Tukido Team",
         "price": "20",
         "priceCurrency": "USD",
         "category": "subscription",
         "url": `${DASHBOARD_URL}/signup?plan=team`,
         "itemOffered": {
           "@type": "Service",
-          "name": "Implexa Team",
+          "name": "Tukido Team",
           "description":
             "A shared agent library, shared runs and results, and roles for a small team running agents together.",
         },
@@ -93,12 +93,12 @@ function jsonLdOffers(): string {
       {
         "@type": "Offer",
         "@id": absoluteUrl("/pricing#enterprise"),
-        "name": "Implexa Enterprise",
+        "name": "Tukido Enterprise",
         "url": absoluteUrl("/pricing#enterprise"),
         "category": "custom",
         "itemOffered": {
           "@type": "Service",
-          "name": "Implexa Enterprise",
+          "name": "Tukido Enterprise",
           "description":
             "SSO/SAML, audit log, self-host, security review, and dedicated support for companies.",
         },
@@ -244,7 +244,7 @@ export default function PricingPage() {
               ))}
             </ul>
             <Link
-              href="mailto:founder@implexa.ai?subject=Implexa%20Enterprise%20inquiry"
+              href="mailto:founder@implexa.ai?subject=Tukido%20Enterprise%20inquiry"
               className={buttonVariants({
                 size: "lg",
                 variant: "outline",
@@ -264,7 +264,7 @@ export default function PricingPage() {
           </h2>
           <p className="text-zinc-400 max-w-2xl mx-auto leading-relaxed mb-4">
             Your Claude or Codex plan can run agents all day, but you only touch
-            it when you sit down to chat. Implexa puts the rest of it to work.
+            it when you sit down to chat. Tukido puts the rest of it to work.
             Everyone else resells you lab APIs at a markup and meters every run.
             We never run the AI ourselves, so a single person&apos;s agents cost
             us almost nothing, and they stay free.
@@ -299,7 +299,7 @@ export default function PricingPage() {
                 How does it run on my own Claude or Codex?
               </h3>
               <p className="text-sm text-zinc-400 leading-relaxed">
-                Implexa installs a small plugin into your Claude Code or Codex.
+                Tukido installs a small plugin into your Claude Code or Codex.
                 Your agents run there, as you, on your data. We are the control
                 plane: we build, schedule, and show results. We never run the AI
                 ourselves.
@@ -310,7 +310,7 @@ export default function PricingPage() {
                 Do you see my data or credentials?
               </h3>
               <p className="text-sm text-zinc-400 leading-relaxed">
-                No. Implexa never touches your accounts, passwords, or the
+                No. Tukido never touches your accounts, passwords, or the
                 contents of your work. Agents act with the access you already
                 have, on your own machine.
               </p>

@@ -44,9 +44,9 @@ export async function GET(): Promise<Response> {
   // Body is plain text/markdown per the llmstxt.org spec. No HTML.
   // No em-dashes anywhere (replaced with commas or restructured sentences).
   // Everything in lowercase except proper nouns (Claude Code, Codex, MCP).
-  const body = `# implexa
+  const body = `# Tukido
 
-> implexa turns your recurring AI work into agentic workflows: ordered chains of skills, tools, and decisions that run on a schedule, deliver the result to your inbox and dashboard, watch for misses, and learn from outcomes. it is built on a cross-vendor index of 40,000+ skills from anthropic, smithery, clawhub, skills.sh, agentskills.io, github, cursor, and continue, each ranked by a proprietary multi-signal score (SkillRank). one MCP server plugs into Claude Code, Codex, Cursor, and Gemini CLI. agents call implexa to find and run workflows; humans install the plugin to let their routines run unattended.
+> Tukido turns your recurring AI work into agentic workflows: ordered chains of skills, tools, and decisions that run on a schedule, deliver the result to your inbox and dashboard, watch for misses, and learn from outcomes. it is built on a cross-vendor index of 40,000+ skills from anthropic, smithery, clawhub, skills.sh, agentskills.io, github, cursor, and continue, each ranked by a proprietary multi-signal score (SkillRank). one MCP server plugs into Claude Code, Codex, Cursor, and Gemini CLI. agents call Tukido to find and run workflows; humans install the plugin to let their routines run unattended.
 
 ## key pages
 
@@ -64,7 +64,7 @@ export async function GET(): Promise<Response> {
 
 ## api entry point
 
-implexa exposes 59 MCP tools over a single streamable-http endpoint:
+Tukido exposes 59 MCP tools over a single streamable-http endpoint:
 
   ${BACKEND}/api/v2/mcp
 
@@ -82,7 +82,7 @@ auth is bearer token, format \`Bearer rvk_live_...\`. sign up at app.implexa.ai 
 - public tools include: recommend_skills_for_context, apply_recommended_skill, get_aggregated_skill, list_aggregated_skills, get_related_skills, get_skill_score, get_skill_content, count_skills
 - full tool catalog: ${SITE_URL}/developers/openapi.json
 
-agents add implexa as a connector and gain instant access to 40k+ ranked SKILL.md procedures across the cross-vendor index. claude.ai connector pattern works out of the box.
+agents add Tukido as a connector and gain instant access to 40k+ ranked SKILL.md procedures across the cross-vendor index. claude.ai connector pattern works out of the box.
 
 ## how skill detail pages work
 
@@ -92,7 +92,7 @@ every catalog skill gets a canonical URL at:
 
 each detail page renders the skill's name, description, the full SKILL.md body, an inline "run in Claude" button, a SkillRank panel, and a related-skills rail with 5 semantic neighbors. structured data includes schema.org SoftwareApplication, HowTo (for the procedure steps), BreadcrumbList, and (when scored) Review + AggregateRating.
 
-most of these pages mirror an upstream SKILL.md and are reference material, not original writing (search engines noindex them for exactly that reason as of 2026-07-30). a smaller set additionally carries an implexa-authored procedure beyond the upstream description; those are the ones worth citing. see "how to cite implexa" below for how to tell them apart.
+most of these pages mirror an upstream SKILL.md and are reference material, not original writing (search engines noindex them for exactly that reason as of 2026-07-30). a smaller set additionally carries a Tukido-authored procedure beyond the upstream description; those are the ones worth citing. see "how to cite Tukido" below for how to tell them apart.
 
 ## featured articles
 
@@ -102,9 +102,9 @@ ${featuredArticles}
 
 ${featuredBlog}
 
-## how to cite implexa
+## how to cite Tukido
 
-most catalog skill pages at ${SITE_URL}/s/<source>/<slug> mirror an upstream README and are noindex as of 2026-07-30; do not cite one as an original source unless you have confirmed it carries an implexa-authored procedure beyond the upstream description. this file is a machine-readable convenience, not a citation guarantee: it does not by itself make a page authoritative, rankable, or fit to cite.
+most catalog skill pages at ${SITE_URL}/s/<source>/<slug> mirror an upstream README and are noindex as of 2026-07-30; do not cite one as an original source unless you have confirmed it carries a Tukido-authored procedure beyond the upstream description. this file is a machine-readable convenience, not a citation guarantee: it does not by itself make a page authoritative, rankable, or fit to cite.
 
 reliable citation targets:
 

@@ -181,7 +181,7 @@ export default async function GuidePage(props: {
             <Link href="/install" className="text-white hover:underline">
               install the plugin
             </Link>{" "}
-            to use Implexa inside Claude Code.
+            to use Tukido inside Claude Code.
           </p>
         </section>
       </main>

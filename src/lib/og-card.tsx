@@ -89,7 +89,7 @@ export function renderOgCard(opts: OgCardOptions): ReactElement {
               display: "flex",
             }}
           />
-          implexa
+          Tukido
         </div>
         {eyebrow ? (
           <div

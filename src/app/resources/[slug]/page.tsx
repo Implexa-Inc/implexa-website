@@ -170,7 +170,7 @@ export default async function ResourcePage(props: {
 
         <section className="text-sm text-zinc-400">
           <p className="mb-3">
-            Ready to try Implexa?{" "}
+            Ready to try Tukido?{" "}
             <Link href="/install" className="text-white hover:underline">
               Install the plugin
             </Link>{" "}

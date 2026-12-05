@@ -288,7 +288,7 @@ export default async function SkillDetailPage(props: {
             "applicationCategory": "AI Agent Skill",
             "operatingSystem": "Cross-platform",
           },
-          "author": { "@type": "Organization", "name": "Implexa" },
+          "author": { "@type": "Organization", "name": "Tukido" },
           "datePublished":
             score?.tier_1?.at ?? score?.updated_at ?? undefined,
           "reviewBody": score?.tier_1?.summary ?? "",
@@ -324,8 +324,8 @@ export default async function SkillDetailPage(props: {
       ? [
           {
             "@type": "CreativeWork",
-            name: `${title} (Implexa-enriched)`,
-            author: { "@type": "Organization", "name": "Implexa" },
+            name: `${title} (Tukido-enriched)`,
+            author: { "@type": "Organization", "name": "Tukido" },
             isBasedOn: {
               "@type": "SoftwareApplication",
               name: title,

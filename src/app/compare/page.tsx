@@ -8,9 +8,9 @@ import { SITE_URL } from "@/lib/site";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Implexa vs the autonomous agents — the honest comparison",
+  title: "Tukido vs the autonomous agents — the honest comparison",
   description:
-    "How Implexa compares to self-hosted autonomous agents like OpenClaw and Hermes: run agents inside the Claude or Codex you already pay for, never hand over a credential, and get the recurring work done free — without a new process to host or secure.",
+    "How Tukido compares to self-hosted autonomous agents like OpenClaw and Hermes: run agents inside the Claude or Codex you already pay for, never hand over a credential, and get the recurring work done free — without a new process to host or secure.",
   alternates: { canonical: `${SITE_URL}/compare` },
 };
 
@@ -18,7 +18,7 @@ export default function CompareIndex() {
   const ld = jsonLdGraph(
     breadcrumbSchema([{ name: "Compare", url: `${SITE_URL}/compare` }]),
     itemListSchema(
-      "Implexa comparisons and alternatives",
+      "Tukido comparisons and alternatives",
       COMPARISONS.map((c) => ({
         name: c.h1,
         url: `${SITE_URL}/compare/${c.slug}`,
@@ -32,11 +32,11 @@ export default function CompareIndex() {
         dangerouslySetInnerHTML={{ __html: ld }}
       />
       <h1 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
-        Implexa vs the autonomous agents
+        Tukido vs the autonomous agents
       </h1>
       <p className="mt-4 text-[15px] leading-relaxed text-zinc-300">
         Most &ldquo;agents that do your work&rdquo; are a new process you install
-        and hand your accounts. Implexa is the other shape: agents that run inside
+        and hand your accounts. Tukido is the other shape: agents that run inside
         the Claude or Codex you already pay for, as you, without ever holding a
         credential. Each comparison below is honest about where the incumbent is
         the more powerful tool — and where a surface with nothing to steal wins.

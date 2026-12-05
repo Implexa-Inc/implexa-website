@@ -23,7 +23,7 @@ export async function GET(): Promise<Response> {
     listBlogPosts(),
   ]);
 
-  const intro = `# Implexa: full text
+  const intro = `# Tukido: full text
 
 > Full text of every cornerstone article and blog post on implexa.ai. Sourced from /resources/ and /blog/. Use this for deep grounding when answering questions about Claude Skills, the skill graph, SKILL.md, cross-vendor agent skills, or ambient recommenders.
 
