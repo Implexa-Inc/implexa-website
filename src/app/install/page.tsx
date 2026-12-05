@@ -12,7 +12,7 @@ const MAC_DOWNLOAD_URL =
   "https://app.implexa.ai/download/macos";
 
 export const metadata: Metadata = {
-  title: "Get started with Tukido",
+  title: "Get started",
   description:
     "Download the one-click macOS app to build and run AI agents in your own Claude or Codex. Free, on the plan you already pay for. Windows, Linux, and terminal users can connect with one command.",
   alternates: { canonical: "/install" },
