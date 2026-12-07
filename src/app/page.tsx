@@ -17,13 +17,11 @@ import { Separator } from "@/components/ui/separator";
 import { SearchBar } from "@/components/search-bar";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { SkillCard } from "@/components/skill-card";
 import { CopyableInstall } from "@/components/copyable-install";
 import { AnimatedTerminal } from "@/components/animated-terminal";
 import { HeroHeadline } from "@/components/hero-headline";
 import { HeroBuildBox } from "@/components/hero-build-box";
 import { ExampleThoughtsBox } from "@/components/example-thoughts-box";
-import type { SkillCard as SkillCardData } from "@/lib/placeholder-data";
 import { CATEGORIES } from "@/lib/placeholder-data";
 
 // Explicit canonical so the homepage is never indexed under a query-string
@@ -41,75 +39,8 @@ export const metadata: Metadata = {
   },
 };
 
-type ToolMatch = {
-  slug?: string;
-  source?: string;
-  name?: string;
-  description?: string;
-  fit_reason?: string;
-  score?: number;
-  author?: string | null;
-};
-
 const BACKEND = process.env.IMPLEXA_API_URL ?? "https://core.implexa.ai";
 const TOKEN = process.env.IMPLEXA_PUBLIC_SEARCH_TOKEN ?? "";
-
-// Fetch N skills from the prod index via recommend_skills_for_context in
-// explicit-search mode. We use a seed query that's broad enough to return
-// diverse results across sources. Tagged with `revalidate: 3600` (1 hr) since
-// the homepage's catalog rail doesn't need finer granularity than that.
-async function fetchHomeSkills(seed: string, count: number): Promise<SkillCardData[]> {
-  if (!TOKEN) return [];
-
-  try {
-    const upstream = await fetch(`${BACKEND}/api/v2/mcp`, {
-      method: "POST",
-      headers: {
-        accept: "application/json, text/event-stream",
-        "content-type": "application/json",
-        authorization: `Bearer ${TOKEN}`,
-      },
-      body: JSON.stringify({
-        jsonrpc: "2.0",
-        id: 1,
-        method: "tools/call",
-        params: {
-          name: "recommend_skills_for_context",
-          arguments: {
-            messages: [seed],
-            topN: Math.min(count, 10),
-            minScore: 0.1,
-            skipGates: true,
-          },
-        },
-      }),
-      signal: AbortSignal.timeout(10000),
-      next: { revalidate: 3600 },
-    });
-
-    if (!upstream.ok) return [];
-
-    const text = await upstream.text();
-    const dataLine = text.split("\n").find((ln) => ln.startsWith("data: "));
-    const jsonStr = dataLine ? dataLine.slice(6) : text;
-    const body: { result?: { content?: Array<{ text?: string }> } } =
-      JSON.parse(jsonStr);
-    const raw = body?.result?.content?.[0]?.text ?? "{}";
-    const parsed: { matches?: ToolMatch[] } = JSON.parse(raw);
-    const matches = Array.isArray(parsed?.matches) ? parsed.matches : [];
-
-    return matches.map((m) => ({
-      slug: String(m.slug ?? ""),
-      source: String(m.source ?? ""),
-      title: String(m.name ?? m.slug ?? ""),
-      description: String(m.description ?? m.fit_reason ?? "").slice(0, 200),
-      tag: m.score ? `${(m.score * 100).toFixed(0)}% match` : "popular",
-      author: m.author ? String(m.author) : "",
-    }));
-  } catch {
-    return [];
-  }
-}
 
 // Live count of indexed skills via the backend count_skills MCP tool. Used
 // only in the subordinate catalog section ("the skills your agents are built
@@ -164,10 +95,7 @@ const TRUST_RAIL = [
 ];
 
 export default async function HomePage() {
-  const [trending, counts] = await Promise.all([
-    fetchHomeSkills("automate productivity sales content", 6),
-    fetchSkillCounts(),
-  ]);
+  const counts = await fetchSkillCounts();
 
   // Hero A/B is PAUSED (founder chose variant A). Hardcoding it removes the
   // only reason this page rendered dynamically per request (the cookie read) -
@@ -656,26 +584,11 @@ export default async function HomePage() {
             ))}
           </div>
 
-          {/* trending */}
-          <div id="trending" className="mb-16">
-            <div className="flex items-baseline justify-between mb-6">
-              <h3 className="text-xl font-semibold text-white">
-                Trending this week
-              </h3>
-              <span className="text-xs text-zinc-500">
-                Ranked across the cross-vendor index
-              </span>
-            </div>
-            {trending.length > 0 ? (
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {trending.map((skill) => (
-                  <SkillCard key={`${skill.source}/${skill.slug}`} skill={skill} />
-                ))}
-              </div>
-            ) : (
-              <p className="text-sm text-zinc-500">Loading trending skills...</p>
-            )}
-          </div>
+          <p id="trending" className="mb-8 text-center text-sm text-zinc-400">
+            <Link href="/claude-skills" className="underline underline-offset-4 hover:text-white">
+              Read about the skill index
+            </Link>
+          </p>
 
           {/* categories */}
           <div>
