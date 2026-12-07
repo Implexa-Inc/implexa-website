@@ -233,16 +233,9 @@ export default async function WorkflowsPage(props: {
           </h1>
         </div>
         <p className="text-lg text-zinc-400 max-w-2xl mb-8">
-          One agent per question people actually ask. Each one stitches{" "}
-          <Link
-            href="/scores"
-            className="text-white underline decoration-amber-400 decoration-2 underline-offset-4 hover:decoration-amber-300 transition-colors"
-          >
-            verified skills
-          </Link>{" "}
-          into a complete recurring job, a daily content pack, a weekly market
-          report, a morning build brief, and runs it on a schedule in your own
-          Claude or Codex. Build once, let it deliver, free.
+          Find agents for recurring work like a daily content pack, a weekly
+          market report, or a morning build brief. Run them on a schedule in
+          your own Claude or Codex.
         </p>
 
         {/* vertical filter chips */}
@@ -299,14 +292,13 @@ export default async function WorkflowsPage(props: {
                 : "Agents are loading"}
             </p>
             <p className="text-sm text-zinc-400 max-w-md mx-auto mb-6">
-              The agent catalog is seeded from the best repeatable jobs across
-              the web. Check back shortly, or browse the skill index.
+              Explore categories to find an agent for your work.
             </p>
             <Link
-              href="/scores"
+              href="/agents"
               className="text-sm text-white hover:underline inline-flex items-center gap-1"
             >
-              Browse skills
+              Browse agents by category
             </Link>
           </div>
         )}
