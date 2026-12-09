@@ -14,29 +14,25 @@ const MAC_DOWNLOAD_URL =
 export const metadata: Metadata = {
   title: "Get started",
   description:
-    "Download the one-click macOS app to build and run AI agents in your own Claude or Codex. Free, on the plan you already pay for. Windows, Linux, and terminal users can connect with one command.",
+    "Download Tukido for macOS. Connect Claude or Codex, choose a trained agent or build your own, and open your results in Work.",
   alternates: { canonical: "/install" },
 };
 
-// What happens after the download. The whole point of the app is that there
-// are no commands to paste: it signs you in and wires Implexa into your own
-// Claude/Codex, so all that's left is to describe a job. Three short beats,
-// not a wall of steps.
 const AFTER = [
   {
     n: "1",
     title: "Open the app",
-    body: "It signs you in and connects Tukido to your own Claude or Codex. Nothing to paste.",
+    body: "Move the app to Applications and open it. Sign in to Tukido and connect Claude or Codex.",
   },
   {
     n: "2",
-    title: "Describe a job",
-    body: "Say what you want done in one sentence. Tukido builds the agent inside your own AI.",
+    title: "Choose an agent",
+    body: "Pick a trained agent in the Marketplace or build your own for the job.",
   },
   {
     n: "3",
-    title: "Put it on a schedule",
-    body: "It runs as you, on your data. The result lands in your inbox.",
+    title: "Run it and open the result",
+    body: "Provide the agent’s input and start the run. Follow its progress and open the result in Work.",
   },
 ];
 
@@ -72,23 +68,25 @@ export default function InstallPage() {
         <p className="text-xs text-zinc-500 mt-3">
           Universal &middot; macOS 11+ &middot; signed &amp; notarized &middot; free
         </p>
+        <p className="mt-2 text-sm text-zinc-400">
+          If Finder shows <strong>Implexa</strong> in the installer, open that app to set up Tukido.
+        </p>
 
-        {/* What happens next — light, three beats. */}
-        <section className="mt-14 space-y-6">
+        <ol aria-label="After downloading" className="mt-14 space-y-6">
           {AFTER.map((s) => (
-            <div key={s.n} className="flex gap-4">
-              <div className="shrink-0 size-7 rounded-md bg-amber-500/10 border border-amber-900/40 inline-flex items-center justify-center text-amber-300 font-mono text-sm">
+            <li key={s.n} className="flex gap-4">
+              <div aria-hidden="true" className="shrink-0 size-7 rounded-md bg-amber-500/10 border border-amber-900/40 inline-flex items-center justify-center text-amber-300 font-mono text-sm">
                 {s.n}
               </div>
               <div>
-                <h3 className="text-base font-medium text-white mb-0.5">
+                <h2 className="text-base font-medium text-white mb-0.5">
                   {s.title}
-                </h3>
+                </h2>
                 <p className="text-sm text-zinc-400 leading-relaxed">{s.body}</p>
               </div>
-            </div>
+            </li>
           ))}
-        </section>
+        </ol>
 
         {/* The one escape hatch, collapsed. Non-Mac + terminal-first + Codex
             users live here; everyone else never has to see a command. */}
