@@ -22,7 +22,7 @@ const AFTER = [
   {
     n: "1",
     title: "Open the app",
-    body: "Move the app to Applications and open it. Sign in to Tukido and connect Claude or Codex.",
+    body: "Open the downloaded disk image, drag Tukido into Applications, then open it and connect Claude or Codex.",
   },
   {
     n: "2",
@@ -69,7 +69,7 @@ export default function InstallPage() {
           Universal &middot; macOS 11+ &middot; signed &amp; notarized &middot; free
         </p>
         <p className="mt-2 text-sm text-zinc-400">
-          If Finder shows <strong>Implexa</strong> in the installer, open that app to set up Tukido.
+          In Finder, the disk image may appear as <strong>Implexa</strong>. The app inside is <strong>Tukido</strong>.
         </p>
 
         <ol aria-label="After downloading" className="mt-14 space-y-6">
