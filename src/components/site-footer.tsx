@@ -5,8 +5,7 @@ export function SiteFooter() {
     <footer className="w-full border-t border-zinc-900 mt-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 py-10 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
         <div className="text-sm text-zinc-500">
-          Tukido · Agents that run your business, free on the Claude or Codex
-          plan you already pay for
+          Tukido is a product of Implexa Inc. Accounts are managed at app.implexa.ai.
         </div>
         <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-zinc-400">
           <Link href="/agents" className="hover:text-white transition-colors">
@@ -66,6 +65,9 @@ export function SiteFooter() {
             className="hover:text-white transition-colors"
           >
             X / Twitter
+          </Link>
+          <Link href="/contact" className="hover:text-white transition-colors">
+            Contact
           </Link>
           <Link href="/privacy" className="hover:text-white transition-colors">
             Privacy

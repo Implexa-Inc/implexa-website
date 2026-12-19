@@ -119,7 +119,7 @@ export function softwareApplicationSchema(skill: SkillForSchema): JsonLdNode {
   const name = skill.name ?? skill.slug.replace(/-/g, " ");
   const description =
     skill.description ??
-    `${name}, a SKILL.md from ${sourceLabel(skill.source)}. one-click install to claude code, codex, or cursor via Tukido.`;
+    `${name}, a SKILL.md from ${sourceLabel(skill.source)}. Review the skill and its source before using it.`;
 
   const node: JsonLdNode = {
     "@type": "SoftwareApplication",

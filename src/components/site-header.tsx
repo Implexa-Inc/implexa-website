@@ -3,22 +3,25 @@ import Link from "next/link";
 export function SiteHeader() {
   return (
     <header className="w-full border-b border-zinc-900 bg-black/80 backdrop-blur sticky top-0 z-40">
+      <div className="border-b border-zinc-900 py-1.5 px-3 text-center text-xs text-zinc-400">
+        Tukido by Implexa Inc. · Sign in or sign up at app.implexa.ai
+      </div>
       <div className="mx-auto max-w-6xl flex h-14 items-center justify-between px-4 sm:px-6">
         <Link
           href="/"
-          className="flex items-center"
+          className="flex min-w-0 items-center"
           aria-label="Tukido home"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/brand/tukido-logo-on-dark.svg"
             alt="Tukido"
-            className="h-7 w-auto"
+            className="h-auto w-[100px] sm:w-[120px]"
             width={120}
             height={32}
           />
         </Link>
-        <nav className="flex items-center gap-1 text-sm">
+        <nav className="flex shrink-0 items-center gap-1 text-sm">
           <Link
             href="/agents"
             className="px-3 py-1.5 text-zinc-400 hover:text-white transition-colors"
@@ -33,7 +36,7 @@ export function SiteHeader() {
           </Link>
           <Link
             href="/pricing"
-            className="px-3 py-1.5 text-zinc-400 hover:text-white transition-colors"
+            className="hidden sm:inline-block px-3 py-1.5 text-zinc-400 hover:text-white transition-colors"
           >
             Pricing
           </Link>

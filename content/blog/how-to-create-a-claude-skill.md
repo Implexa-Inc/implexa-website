@@ -22,24 +22,9 @@ by the end, you'll have a skill that triggers automatically when the matching ta
 
 ## step 1: install the Tukido plugin
 
-open a terminal and run:
+Follow the [Tukido installation guide](/install) for Claude Code. Tukido is made by Implexa Inc. The guide explains what the plugin adds to Claude Code and how to inspect the optional installer before using it.
 
-```bash
-curl -fsSL https://core.implexa.ai/install.sh | bash
-```
-
-the installer:
-
-1. adds Tukido to your Claude Code plugin marketplace
-2. installs the plugin into the cache
-3. wires up the MCP server (the part that captures tool calls)
-4. walks you through linking your install to your account
-
-if you don't have a Tukido account yet, the script opens a browser tab to create one. free tier, no credit card.
-
-restart Claude Code (`Cmd+Q` then relaunch on Mac) so the new plugin loads.
-
-> **already have it installed?** re-run the script anyway if you're below v0.6.0. Claude Code's auto-update refreshes the marketplace but doesn't always repopulate the version cache. the script handles both fresh installs and upgrades.
+After setup, restart Claude Code so it loads the plugin.
 
 ## step 2: pick a workflow to demonstrate
 

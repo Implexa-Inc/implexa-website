@@ -1,160 +1,98 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowLeft, Download } from "lucide-react";
+import { Download } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
-const DASHBOARD_URL = "https://app.implexa.ai";
-// Stable "latest" link — always resolves to the newest published universal dmg
-// (Apple Silicon + Intel), signed + notarized. Hosted on the public releases repo
-// so the desktop source stays private.
-const MAC_DOWNLOAD_URL =
-  "https://app.implexa.ai/download/macos";
+const MAC_DOWNLOAD_URL = "https://app.implexa.ai/download/macos";
+const linkStyle = "text-zinc-100 underline underline-offset-4 hover:text-amber-300";
 
 export const metadata: Metadata = {
-  title: "Get started",
+  title: "Install Tukido for Mac",
   description:
-    "Download Tukido for macOS. Connect Claude or Codex, choose a trained agent or build your own, and open your results in Work.",
+    "Download Tukido Desktop from Implexa Inc. for macOS. Check the publisher, sign in, and review optional Claude Code and Codex plugin setup.",
   alternates: { canonical: "/install" },
 };
-
-const AFTER = [
-  {
-    n: "1",
-    title: "Open the app",
-    body: "Open Tukido-universal.dmg and drag Tukido into Applications. Open Tukido and connect Claude or Codex.",
-  },
-  {
-    n: "2",
-    title: "Choose an agent",
-    body: "Pick a trained agent in the Marketplace or build your own for the job.",
-  },
-  {
-    n: "3",
-    title: "Run it and open the result",
-    body: "Provide the agent’s input and start the run. Follow its progress and open the result in Work.",
-  },
-];
 
 export default function InstallPage() {
   return (
     <>
       <SiteHeader />
-      <main className="flex-1 mx-auto w-full max-w-2xl px-4 sm:px-6 py-16">
-        <Link
-          href="/"
-          className="inline-flex items-center gap-2 text-sm text-zinc-500 hover:text-white mb-10"
-        >
-          <ArrowLeft className="size-3.5" aria-hidden="true" />
-          Back home
-        </Link>
-
-        <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight text-white mb-3">
-          Get started
+      <main className="flex-1 mx-auto w-full max-w-2xl px-5 py-14 text-zinc-300">
+        <h1 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+          Install Tukido for Mac
         </h1>
-        <p className="text-lg text-zinc-400 mb-8 max-w-xl">
-          One download. The app connects your own Claude or Codex and runs your
-          agents on the plan you already pay for. Free.
+        <p className="mt-4 text-lg leading-relaxed">
+          Tukido Desktop runs agents on your Mac using Claude or Codex. Implexa Inc.
+          publishes and signs the app. The download is free. Your AI plan and any
+          paid services you choose are separate.
         </p>
-
-        {/* The single primary action. Everything else on the page supports it. */}
-        <a
-          href={MAC_DOWNLOAD_URL}
-          className="inline-flex items-center justify-center gap-2 rounded-md bg-white text-black px-6 py-3 text-base font-semibold hover:bg-zinc-200 transition-colors"
-        >
-          <Download className="size-5" aria-hidden="true" />
-          Download Tukido for macOS
-        </a>
-        <p className="text-xs text-zinc-500 mt-3">
-          Universal &middot; macOS 11+ &middot; signed &amp; notarized &middot; free
-        </p>
-
-        <ol aria-label="After downloading" className="mt-14 space-y-6">
-          {AFTER.map((s) => (
-            <li key={s.n} className="flex gap-4">
-              <div aria-hidden="true" className="shrink-0 size-7 rounded-md bg-amber-500/10 border border-amber-900/40 inline-flex items-center justify-center text-amber-300 font-mono text-sm">
-                {s.n}
-              </div>
-              <div>
-                <h2 className="text-base font-medium text-white mb-0.5">
-                  {s.title}
-                </h2>
-                <p className="text-sm text-zinc-400 leading-relaxed">{s.body}</p>
-              </div>
-            </li>
-          ))}
+        <section aria-label="Mac download" className="my-8 space-y-4 rounded-2xl border border-zinc-800 bg-zinc-950 p-6">
+          <p className="font-medium text-white">Tukido-universal.dmg · macOS 11 or later</p>
+          <p className="text-sm leading-relaxed">
+            For Apple silicon and Intel Macs. The download goes through app.implexa.ai
+            to the official{" "}
+            <a className={linkStyle} href="https://github.com/Implexa-Inc/implexa-releases/releases/latest">
+              Implexa Inc. release on GitHub
+            </a>. You can check the version and file hashes there first.
+          </p>
+          {/* Use a plain link. The installer must never be prefetched. */}
+          <a href={MAC_DOWNLOAD_URL} referrerPolicy="no-referrer"
+            className="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 font-medium text-black hover:bg-zinc-200">
+            <Download className="size-5" aria-hidden="true" />
+            Download Tukido for macOS
+          </a>
+          <p className="text-sm text-zinc-400">Signed by Implexa Inc. · Notarized by Apple</p>
+        </section>
+        <h2 className="text-xl font-medium text-white">After downloading</h2>
+        <ol className="my-5 list-decimal space-y-4 pl-5 leading-relaxed marker:text-zinc-500">
+          <li>Open Tukido-universal.dmg. The disk image may appear as Implexa in Finder.
+            Drag Tukido into Applications, then open it there.</li>
+          <li>Sign in to Tukido at <strong className="text-white">app.implexa.ai</strong>.
+            Only approve a device connection you started on your own Mac.</li>
+          <li>Choose Claude or Codex. Before starting an agent, check its Setup page
+            for any files, accounts or local commands it needs.</li>
         </ol>
-
-        {/* The one escape hatch, collapsed. Non-Mac + terminal-first + Codex
-            users live here; everyone else never has to see a command. */}
-        <details className="mt-14 group rounded-lg border border-zinc-800 bg-zinc-950">
-          <summary className="cursor-pointer select-none list-none px-5 py-4 text-sm text-zinc-300 hover:text-white flex items-center gap-2">
-            <span className="text-zinc-500 group-open:rotate-90 transition-transform inline-block">
-              &#9656;
-            </span>
-            Not on a Mac, or prefer the terminal?
+        <p className="text-sm leading-relaxed">
+          If your browser or Mac shows a security warning, stop and{" "}
+          <Link href="/contact" className={linkStyle}>contact Implexa</Link>.
+          Keep your security protections on.
+        </p>
+        <details className="mt-8 rounded-xl border border-zinc-800 p-5 text-sm leading-relaxed">
+          <summary className="cursor-pointer text-base font-medium text-white">
+            Optional plugin setup for Claude Code and Codex
           </summary>
-          <div className="px-5 pb-5 pt-1 border-t border-zinc-800 space-y-5">
-            <p className="text-sm text-zinc-400">
-              Paste one command into your own Claude Code or Codex. It installs
-              the Tukido plugin and creates your free account on sign-in. Fully
-              quit and relaunch to pick up the new tools.
+          <div className="mt-4 space-y-4">
+            <p>
+              Start in Tukido Desktop settings. If you prefer manual setup, review
+              the installer for your AI app on GitHub. Each link opens source code.
             </p>
-
-            <div>
-              <p className="text-xs uppercase tracking-wider text-zinc-500 mb-1.5 font-mono">
-                Claude Code
-              </p>
-              <CodeBlock command="curl -fsSL https://core.implexa.ai/install.sh | bash" />
-            </div>
-
-            <div>
-              <p className="text-xs uppercase tracking-wider text-zinc-500 mb-1.5 font-mono">
-                Codex
-              </p>
-              <CodeBlock command="curl -fsSL https://core.implexa.ai/install-for-codex.sh | bash" />
-              <p className="text-xs text-zinc-500 mt-2">
-                Needs the OpenAI Codex CLI 0.50 or newer (
-                <code className="text-zinc-400">npm install -g @openai/codex</code>
-                ).
-              </p>
-            </div>
-
-            <p className="text-xs text-zinc-500">
-              Prefer to start on the web?{" "}
-              <Link
-                href={`${DASHBOARD_URL}/signup?plan=free`}
-                className="text-white hover:underline"
-              >
-                Create your free account
-              </Link>{" "}
-              and your dashboard shows the command scoped to you.
+            <p>
+              <a className={linkStyle} href="https://github.com/Implexa-Inc/implexa-claude-plugin/blob/main/scripts/install-user-hooks.sh">
+                Review the Claude Code installer
+              </a>{" "}
+              for changes to your user plugins, hooks and connection settings.
+            </p>
+            <p>
+              <a className={linkStyle} href="https://github.com/Implexa-Inc/implexa-codex-plugin/blob/main/install-for-codex.sh">
+                Review the Codex installer
+              </a>{" "}
+              for changes to your local plugin cache and MCP configuration.
+              Codex uses the signed-in Tukido Desktop app on macOS.
+            </p>
+            <p>
+              For manual installation, save the reviewed script from GitHub.
+              Inspect the saved file before deciding whether to run it with Bash.
+              Restart your AI app after installation.
             </p>
           </div>
         </details>
-
-        <p className="mt-12 text-sm text-zinc-500">
-          Stuck?{" "}
-          <Link
-            href="https://github.com/Implexa-Inc"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-white hover:underline"
-          >
-            Open an issue
-          </Link>
-          . Most fixes ship same-day.
+        <p className="mt-8 text-sm">
+          <Link href="/privacy" className={linkStyle}>Privacy policy</Link> ·{" "}
+          <Link href="/contact" className={linkStyle}>Contact support</Link>
         </p>
       </main>
       <SiteFooter />
     </>
-  );
-}
-
-function CodeBlock({ command }: { command: string }) {
-  return (
-    <pre className="bg-black border border-zinc-800 rounded-md p-3 text-sm text-zinc-200 overflow-auto">
-      <code>{command}</code>
-    </pre>
   );
 }

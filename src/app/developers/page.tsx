@@ -495,8 +495,8 @@ export default function DevelopersPage() {
                 via the plugin
               </h3>
               <p className="text-sm text-zinc-400 leading-relaxed mb-3">
-                already wired into claude code and codex. one curl command
-                writes the hook + MCP server config.
+                Review setup options for Claude Code and Codex, including the
+                plugin source and local configuration changes.
               </p>
               <Link
                 href="/install"

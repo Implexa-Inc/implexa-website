@@ -172,9 +172,9 @@ export default async function ResourcePage(props: {
           <p className="mb-3">
             Ready to try Tukido?{" "}
             <Link href="/install" className="text-white hover:underline">
-              Install the plugin
+              Read the installation guide
             </Link>{" "}
-            in 30 seconds, or{" "}
+            or{" "}
             <Link href="/" className="text-white hover:underline">
               search the index
             </Link>{" "}

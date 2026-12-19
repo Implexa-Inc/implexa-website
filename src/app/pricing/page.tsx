@@ -18,7 +18,7 @@ const FREE_FEATURES = [
   "They run in your own Claude or Codex, as you, on your real data",
   "Put any agent on a schedule: hourly, daily, weekly",
   "One dashboard for every agent, every run, every result",
-  "We never touch your accounts, passwords, or the contents of your work",
+  "Review the files, tools and connections an agent needs in Setup",
   "No second AI bill and no per-run metering, ever",
 ];
 

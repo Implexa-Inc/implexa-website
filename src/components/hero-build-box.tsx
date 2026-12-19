@@ -97,6 +97,7 @@ export function HeroBuildBox() {
             }
           }}
           placeholder={EXAMPLES[idx]}
+          aria-describedby="signup-intent"
           aria-label="Describe the job your agent should do"
           className="flex-1 min-w-0 bg-transparent py-2.5 text-base sm:text-lg text-white placeholder:text-zinc-600 outline-none caret-amber-400"
         />
@@ -106,10 +107,15 @@ export function HeroBuildBox() {
           disabled={!value.trim()}
           className="inline-flex flex-none items-center gap-1.5 rounded-xl bg-white px-5 py-2.5 text-sm font-medium text-black hover:bg-zinc-200 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
         >
-          Build it
+          Continue
           <ArrowRight className="size-4" aria-hidden="true" />
         </button>
       </div>
+
+      <p id="signup-intent" className="mt-3 text-sm text-zinc-400">
+        Continue to sign up at app.implexa.ai. Your description travels in the link.
+        Leave out passwords and private details.
+      </p>
 
       {/* tap an example to fill the box with real, editable text. It also
           nudges the demo terminal below to play that example's story

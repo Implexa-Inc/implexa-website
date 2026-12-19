@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "node --experimental-strip-types --test src/lib/skill-indexability.test.ts src/lib/skill-catalog.test.ts src/lib/workflow-indexability.test.ts src/lib/workflow-catalog.test.ts src/lib/workflow-sitemap.test.ts src/lib/workflow-metadata.test.ts src/lib/workflow-query.test.ts src/lib/jsonld.test.ts src/lib/faq.test.ts src/lib/signup-attribution.test.ts"
+    "test": "node --experimental-strip-types --test src/lib/skill-indexability.test.ts src/lib/skill-catalog.test.ts src/lib/workflow-indexability.test.ts src/lib/workflow-catalog.test.ts src/lib/workflow-sitemap.test.ts src/lib/workflow-metadata.test.ts src/lib/workflow-query.test.ts src/lib/jsonld.test.ts src/lib/faq.test.ts src/lib/signup-attribution.test.ts src/lib/public-install.test.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",
@@ -22,6 +22,7 @@
     "next": "16.2.6",
     "react": "19.2.4",
     "react-dom": "19.2.4",
+    "sanitize-html": "2.19.0",
     "shadcn": "^4.8.0",
     "tailwind-merge": "^3.6.0",
     "tw-animate-css": "^1.4.0"
@@ -31,6 +32,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/sanitize-html": "2.16.2",
     "eslint": "^9",
     "eslint-config-next": "16.2.6",
     "tailwindcss": "^4",
