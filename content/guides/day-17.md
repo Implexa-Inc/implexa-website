@@ -5,10 +5,10 @@ description: "The Day 17 moment from the @ImplexaAI build-solo series. I let an 
 publishedAt: "2026-06-17"
 day: 17
 reelHook: "outcome"
-tags: ["day-17", "agents", "outcome", "seo", "search-console", "lovable", "replit", "vercel", "claude-code", "codex", "implexa", "solo-founder"]
+tags: ["day-17", "agents", "outcome", "seo", "search-console", "lovable", "replit", "vercel", "claude-code", "codex", "Tukido", "solo-founder"]
 ---
 
-# Day 17 — The Agent Did the Step I Forgot to Ask For (Implexa AI Guide)
+# Day 17 — The Agent Did the Step I Forgot to Ask For (Tukido AI Guide)
 
 *Part of "YOU building a $Bn company, solo." Day-N is an internal index — this one stands on its own.*
 
@@ -62,7 +62,7 @@ Grounding (so this stays honest): a developer who knows the playbook could do ev
 
 ## How you get it
 
-You don't write code to build this agent. **You prompt Claude Code or Codex**, and the agent runs inside your own Claude. This exact migration agent is **public** on Implexa — point it at your own Lovable or Replit site and run the same job.
+You don't write code to build this agent. **You prompt Claude Code or Codex**, and the agent runs inside your own Claude. This exact migration agent is **public** on Tukido — point it at your own Lovable or Replit site and run the same job.
 
 → Run this agent: [Graduate a Lovable/Replit app to a Claude-owned, AEO-ready Vercel stack](https://implexa.ai/workflows/graduate-a-lovable-replit-app-to-a-claude-owned-aeo-ready-ve)
 
@@ -78,6 +78,6 @@ Days 1–6: ship a real full-stack app this week. Days 7–16: teach your agent 
 
 ## Resources
 
-- Implexa: build and run agents inside your own Claude or Codex — [implexa.ai](https://implexa.ai)
+- Tukido: build and run agents inside your own Claude or Codex — [implexa.ai](https://implexa.ai)
 - [The public migration agent](https://implexa.ai/workflows/graduate-a-lovable-replit-app-to-a-claude-owned-aeo-ready-ve)
 - Google Search Console — [search.google.com/search-console](https://search.google.com/search-console)

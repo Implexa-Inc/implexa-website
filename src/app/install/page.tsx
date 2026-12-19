@@ -22,7 +22,7 @@ const AFTER = [
   {
     n: "1",
     title: "Open the app",
-    body: "Open the downloaded disk image, drag Tukido into Applications, then open it and connect Claude or Codex.",
+    body: "Open Tukido-universal.dmg and drag Tukido into Applications. Open Tukido and connect Claude or Codex.",
   },
   {
     n: "2",
@@ -63,13 +63,10 @@ export default function InstallPage() {
           className="inline-flex items-center justify-center gap-2 rounded-md bg-white text-black px-6 py-3 text-base font-semibold hover:bg-zinc-200 transition-colors"
         >
           <Download className="size-5" aria-hidden="true" />
-          Download for macOS
+          Download Tukido for macOS
         </a>
         <p className="text-xs text-zinc-500 mt-3">
           Universal &middot; macOS 11+ &middot; signed &amp; notarized &middot; free
-        </p>
-        <p className="mt-2 text-sm text-zinc-400">
-          In Finder, the disk image may appear as <strong>Implexa</strong>. The app inside is <strong>Tukido</strong>.
         </p>
 
         <ol aria-label="After downloading" className="mt-14 space-y-6">

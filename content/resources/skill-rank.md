@@ -1,14 +1,14 @@
 ---
-title: "SkillRank: how implexa scores 22,000+ skills across vendors"
+title: "SkillRank: how Tukido scores 22,000+ skills across vendors"
 slug: "skill-rank"
-description: "SkillRank is implexa's quality + relevance score for every AI skill in the cross-vendor graph. four signals, one number, ranked + searchable inside Claude Code and Codex."
+description: "SkillRank is Tukido's quality + relevance score for every AI skill in the cross-vendor graph. four signals, one number, ranked + searchable inside Claude Code and Codex."
 publishedAt: "2026-05-27"
-tags: ["skillrank", "ranking", "search", "skill-quality", "implexa"]
+tags: ["skillrank", "ranking", "search", "skill-quality", "Tukido"]
 ---
 
-# SkillRank: how implexa scores 22,000+ skills
+# SkillRank: how Tukido scores 22,000+ skills
 
-every skill in implexa's cross-vendor index gets a number between 0 and 10. that number, **SkillRank**, controls which skill bubbles to the top when you ask "implexa, find me a skill for cold outreach" — and which skills get demoted to page 12.
+every skill in Tukido's cross-vendor index gets a number between 0 and 10. that number, **SkillRank**, controls which skill bubbles to the top when you ask "Tukido, find me a skill for cold outreach" — and which skills get demoted to page 12.
 
 PageRank organized the web by ranking documents on inbound link signals. SkillRank does the same thing for AI skills, ranking them on signals that actually predict whether a skill produces good work.
 
@@ -82,11 +82,11 @@ SkillRank breaks the loop because:
 
 ## the privacy promise
 
-SkillRank's outcome + feedback signals are aggregated across users — *no individual user's ratings are exposed*. the ambient recommender that produces some of those signals never logs prompts that don't match a skill. that's how Implexa's privacy-by-discard model maintains the signal stream without retaining sensitive workflow data.
+SkillRank's outcome + feedback signals are aggregated across users — *no individual user's ratings are exposed*. the ambient recommender that produces some of those signals never logs prompts that don't match a skill. that's how Tukido's privacy-by-discard model maintains the signal stream without retaining sensitive workflow data.
 
 ## ranked + runnable
 
-SkillRank scores are visible everywhere implexa surfaces skills:
+SkillRank scores are visible everywhere Tukido surfaces skills:
 
 - the [/scores leaderboard](/scores) ranks all 22,000+ indexed skills by SkillRank
 - `/implexa:suggest` and `/implexa:run` show SkillRank-ordered matches inline in your Claude Code or Codex session

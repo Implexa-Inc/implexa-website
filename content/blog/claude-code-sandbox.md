@@ -8,7 +8,7 @@ tags: ["claude-code", "sandbox", "security", "automation", "permissions"]
 
 The first time Claude Code stops to ask whether it can run `npm test`, you approve it. The fortieth time, you stop reading the prompt and just hit approve, which is the exact moment the permission stopped protecting you. The Claude Code sandbox exists to break that loop. It runs Bash commands inside an operating-system boundary that decides what a command can touch, so Claude can run your build, your tests, and most of your shell work without asking, and you only hear about it when a command tries to reach past the fence.
 
-We run Claude Code unattended at implexa, hundreds of scheduled agent runs a week with nobody at the keyboard, and this is the feature that makes those runs finish instead of hanging on an approval dialog at 3am. The sections below walk through what the sandbox actually does, grounded in the [official sandboxing docs](https://code.claude.com/docs/en/sandboxing), and where it stops.
+We run Claude Code unattended at Tukido, hundreds of scheduled agent runs a week with nobody at the keyboard, and this is the feature that makes those runs finish instead of hanging on an approval dialog at 3am. The sections below walk through what the sandbox actually does, grounded in the [official sandboxing docs](https://code.claude.com/docs/en/sandboxing), and where it stops.
 
 ## What is the Claude Code sandbox?
 
@@ -75,7 +75,7 @@ The fix is the `sandbox.credentials` block, added in Claude Code v2.1.187. List 
 }
 ```
 
-There is a cleverer `"mode": "mask"` for tokens you still need working, where the command sees a placeholder and the proxy swaps in the real value only on the way to an approved host, so `gh` keeps authenticating while nothing Claude runs ever holds the real token. This is the part that lines up with how we think about trust at implexa: an agent should be able to do its job without ever holding the keys to your accounts.
+There is a cleverer `"mode": "mask"` for tokens you still need working, where the command sees a placeholder and the proxy swaps in the real value only on the way to an approved host, so `gh` keeps authenticating while nothing Claude runs ever holds the real token. This is the part that lines up with how we think about trust at Tukido: an agent should be able to do its job without ever holding the keys to your accounts.
 
 ## What the sandbox does not protect against
 
@@ -83,7 +83,7 @@ Plenty, and the docs say so plainly: the sandbox reduces risk, it is not a compl
 
 None of that makes the sandbox pointless. It makes it a strong layer rather than a wall, best paired with permission rules and hooks instead of asked to stand alone.
 
-## How we use the sandbox at implexa
+## How we use the sandbox at Tukido
 
 We treat it as the floor under unattended runs, not the whole safety story. A scheduled agent runs with the sandbox on and its credential files denied, so a run that goes sideways is contained to the project directory and a short list of domains. Above that sits [settings.json](/blog/claude-code-settings-json) for the permission allowlist and [hooks](/blog/claude-code-hooks) for the hard floors we cannot cross, like blocking a push to main. It is the same instinct behind [plan mode](/blog/claude-code-plan-mode), which keeps the model in a read-only sandbox while it drafts an approach. The sandbox is one clean layer in that stack. If you are moving toward [scheduled, hands-off runs](/blog/schedule-claude-code), turning it on is one of the higher-leverage things you can do, and it takes about a minute.
 

@@ -71,7 +71,7 @@ When an instruction outgrows a line or two, move it to the right home:
 - **Rules that only matter for part of the codebase** belong in `.claude/rules/`, where you can scope them to file patterns with a `paths:` field so they load only when Claude touches matching files.
 - **Something that must happen at a fixed moment**, like a check that always runs before a commit, belongs in a [hook](/blog/claude-code-hooks), because memory shapes behavior but never guarantees it.
 
-That division of labor is also why persistent memory matters beyond a single session. An agent that records what it learns and reloads it next time is an agent that gets a little sharper every run rather than starting from zero — the difference between a tool you re-explain each morning and one that compounds. It is the same reason [Implexa](/) leans on your own Claude Code setup: the memory, skills, and context live with you, so the agents you build keep improving on your real work.
+That division of labor is also why persistent memory matters beyond a single session. An agent that records what it learns and reloads it next time is an agent that gets a little sharper every run rather than starting from zero — the difference between a tool you re-explain each morning and one that compounds. It is the same reason [Tukido](/) leans on your own Claude Code setup: the memory, skills, and context live with you, so the agents you build keep improving on your real work.
 
 ## Frequently asked questions
 

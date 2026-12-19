@@ -50,7 +50,7 @@ export async function generateMetadata(props: {
       url,
       title,
       description,
-      siteName: "implexa",
+      siteName: "Tukido",
       publishedTime: post.frontmatter.publishedAt,
       tags: post.frontmatter.tags,
     },
@@ -128,7 +128,7 @@ export default async function BlogPostPage(props: {
   const ldJson = jsonLdGraph(
     articleNode,
     breadcrumbSchema([
-      { name: "implexa", url: absoluteUrl("/") },
+      { name: "Tukido", url: absoluteUrl("/") },
       { name: "blog", url: absoluteUrl("/blog") },
       { name: title, url: articleUrl },
     ]),
@@ -207,7 +207,7 @@ export default async function BlogPostPage(props: {
 
         <section className="text-sm text-zinc-400">
           <p className="mb-3">
-            ready to try implexa?{" "}
+            ready to try Tukido?{" "}
             <Link href="/install" className="text-white hover:underline">
               install the plugin
             </Link>{" "}

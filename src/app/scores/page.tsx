@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { ArrowLeft, BarChart3, TrendingUp } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { absoluteUrl, DEFAULT_OG_IMAGE } from "@/lib/site";
+import { sourceLabel, absoluteUrl, DEFAULT_OG_IMAGE } from "@/lib/site";
 import { jsonLdGraph, breadcrumbSchema, scoresPageSchema } from "@/lib/jsonld";
 
 // /scores is the public leaderboard of SkillScore display scores. Renders a
@@ -102,7 +102,7 @@ export async function generateMetadata(props: {
   const sp = await props.searchParams;
   const source = typeof sp.source === "string" ? sp.source : "";
   return {
-    title: source ? `top ${source} skills · SkillRank` : "top-rated skills · SkillRank",
+    title: source ? `top ${sourceLabel(source)} skills · SkillRank` : "top-rated skills · SkillRank",
     description:
       "the SkillRank leaderboard for AI skills. 22,000+ skills from Anthropic, Smithery, ClawHub, Skills.sh, GitHub ranked by structural quality, semantic match, tool overlap, and outcome signals.",
     alternates: { canonical: "/scores" },
@@ -110,8 +110,8 @@ export async function generateMetadata(props: {
       type: "website",
       url: absoluteUrl("/scores"),
       title: source
-        ? `top ${source} skills, ranked by SkillRank | implexa`
-        : "top-rated skills, ranked by SkillRank | implexa",
+        ? `top ${sourceLabel(source)} skills, ranked by SkillRank | Tukido`
+        : "top-rated skills, ranked by SkillRank | Tukido",
       description:
         "the SkillRank leaderboard across the cross-vendor skill graph. multi-signal ranking for every AI skill in the index.",
       images: [DEFAULT_OG_IMAGE],
@@ -163,7 +163,7 @@ export default async function ScoresPage(props: {
       })),
     ),
     breadcrumbSchema([
-      { name: "implexa", url: absoluteUrl("/") },
+      { name: "Tukido", url: absoluteUrl("/") },
       { name: "scores", url: absoluteUrl("/scores") },
     ]),
   );
@@ -212,7 +212,7 @@ export default async function ScoresPage(props: {
                     : "border border-zinc-800 text-zinc-300 hover:border-zinc-600 hover:bg-zinc-950"
                 }`}
               >
-                {s}
+                {sourceLabel(s)}
               </Link>
             );
           })}
@@ -243,7 +243,7 @@ export default async function ScoresPage(props: {
                         {s.display_score.toFixed(1)}
                       </td>
                       <td className="py-3 px-4">
-                        <span className="text-xs text-zinc-400 font-mono">{s.source}</span>
+                        <span className="text-xs text-zinc-400 font-mono">{sourceLabel(s.source)}</span>
                       </td>
                       {/* Two distinct linkable surfaces in this cell:
                           - the skill name + summary → /s/<source>/<slug>
@@ -324,7 +324,7 @@ export default async function ScoresPage(props: {
           <div className="rounded-lg border border-zinc-900 bg-zinc-950 p-8 text-center">
             <TrendingUp className="size-8 text-zinc-700 mx-auto mb-4" aria-hidden="true" />
             <p className="text-base text-white mb-2">
-              {sourceFilter ? `no scored skills yet for ${sourceFilter}` : "scoring in progress"}
+              {sourceFilter ? `no scored skills yet for ${sourceLabel(sourceFilter)}` : "scoring in progress"}
             </p>
             <p className="text-sm text-zinc-400 max-w-md mx-auto mb-6">
               the scoring batch grades every indexed skill with Haiku. results

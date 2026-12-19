@@ -80,7 +80,7 @@ export function SkillScorePanel({ score }: Props) {
             </div>
           </div>
           <div className="text-[11px] text-zinc-600">
-            evaluated by implexa,{" "}
+            evaluated by Tukido,{" "}
             {tier1?.model ? `${tier1.model}` : "haiku"}
             {tier1?.at
               ? ` · ${new Date(tier1.at).toISOString().slice(0, 10)}`

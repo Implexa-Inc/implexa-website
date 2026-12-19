@@ -158,7 +158,7 @@ You can find Claude Skills in three places: Anthropic's own bundled and document
 
 - **Anthropic's bundled skills and docs.** Claude Code ships with a set of built-in skills, and Anthropic publishes a format reference plus a long-form building guide. Start here for the canonical spec.
 - **Community libraries and repos.** Open-source collections on GitHub gather hundreds of skills, many of which also run in other coding agents. Good for examples and for copy-and-adapt starting points.
-- **Skill-graph hosts.** Tools like [implexa](https://implexa.ai) give each skill a shareable link, version it, and track whether it actually produced an outcome when a teammate ran it.
+- **Skill-graph hosts.** Tools like [Tukido](https://implexa.ai) give each skill a shareable link, version it, and track whether it actually produced an outcome when a teammate ran it.
 
 A quick note on quality: the comprehensive "100 skills I tried" lists are useful for discovery, but most listed skills cover only intent, inputs, procedure, and output. Before you rely on one, check whether it also encodes decision points and an outcome signal. Those two are what keep it from drifting.
 
@@ -204,7 +204,7 @@ You build a skill one of two ways: hand-write the `SKILL.md`, or demonstrate the
 
 **Hand-write it.** Open a text editor, write the `SKILL.md`, save it in `~/.claude/skills/your-skill/`. Works for short skills. Falls apart at length because you have to articulate decisions you'd normally make on autopilot.
 
-**Demonstrate it once.** Run [implexa](https://implexa.ai) and `/implexa:record`. Do the workflow normally. Answer 2 to 4 short interview questions about decisions, output format, and what signals success. The skill gets authored from your actual behavior plus your answers, including the decision rationale most hand-written skills skip.
+**Demonstrate it once.** Run [Tukido](https://implexa.ai) and `/implexa:record`. Do the workflow normally. Answer 2 to 4 short interview questions about decisions, output format, and what signals success. The skill gets authored from your actual behavior plus your answers, including the decision rationale most hand-written skills skip.
 
 We call the captured layer **decision traces**: visible tool calls plus the interview-extracted rationale. Walkthrough in [how to create a Claude Skill](/blog/how-to-create-a-claude-skill).
 

@@ -3,7 +3,7 @@ title: "how to create a claude skill (step-by-step)"
 slug: "how-to-create-a-claude-skill"
 description: "a 7-step walkthrough for creating your first Claude Skill, from install through recording, interview, activation, and sharing with your team."
 publishedAt: "2026-05-18"
-tags: ["claude-skills", "SKILL.md", "tutorial", "implexa"]
+tags: ["claude-skills", "SKILL.md", "tutorial", "Tukido"]
 ---
 
 # how to create a claude skill (step-by-step)
@@ -20,7 +20,7 @@ by the end, you'll have a skill that triggers automatically when the matching ta
 - a workflow you do repeatedly. anything 3 to 7 steps that touches one or more tools (CRM, docs, search, internal API). best candidates: things you've copy-pasted prompts for more than twice.
 - about 10 minutes.
 
-## step 1: install the implexa plugin
+## step 1: install the Tukido plugin
 
 open a terminal and run:
 
@@ -30,12 +30,12 @@ curl -fsSL https://core.implexa.ai/install.sh | bash
 
 the installer:
 
-1. adds Implexa to your Claude Code plugin marketplace
+1. adds Tukido to your Claude Code plugin marketplace
 2. installs the plugin into the cache
 3. wires up the MCP server (the part that captures tool calls)
 4. walks you through linking your install to your account
 
-if you don't have an Implexa account yet, the script opens a browser tab to create one. free tier, no credit card.
+if you don't have a Tukido account yet, the script opens a browser tab to create one. free tier, no credit card.
 
 restart Claude Code (`Cmd+Q` then relaunch on Mac) so the new plugin loads.
 
@@ -65,7 +65,7 @@ in Claude Code, run:
 /implexa:record
 ```
 
-Implexa asks you a few setup questions:
+Tukido asks you a few setup questions:
 
 1. **proposed skill name**: short, kebab-case. e.g., `prep-sales-call`, `weekly-standup`, `pr-review-checklist`.
 2. **initial intent**: one sentence on what this skill is for. this becomes the seed for the skill's `description` field.
@@ -98,7 +98,7 @@ when the workflow is done, run:
 /implexa:record stop
 ```
 
-Implexa pauses for ~10 seconds while it generates **2 to 4 targeted interview questions**. these aren't generic "tell us more" questions. they're surgical, based on what you actually did:
+Tukido pauses for ~10 seconds while it generates **2 to 4 targeted interview questions**. these aren't generic "tell us more" questions. they're surgical, based on what you actually did:
 
 - *"at step 4 you filtered to only deals over $50k. why that threshold?"* (decision)
 - *"what does a good output look like, paragraph summary, structured fields, or a Slack-ready blurb?"* (output contract)
@@ -111,7 +111,7 @@ answer all 2 to 4 questions. about 60 seconds.
 
 ## step 6: activate and review
 
-Implexa drafts the `SKILL.md` from your trace + interview answers and writes it to `~/.claude/skills/{your-skill-name}/`.
+Tukido drafts the `SKILL.md` from your trace + interview answers and writes it to `~/.claude/skills/{your-skill-name}/`.
 
 run:
 
@@ -143,7 +143,7 @@ a skill isn't done at v1. real workflows shift as you learn what's actually usef
 /implexa:update-skill {your-skill-name}
 ```
 
-you demonstrate the workflow again with whatever changes you've learned. Implexa **merges** the new demonstration into the existing skill. it doesn't hard-replace. existing structure is preserved, new steps get integrated.
+you demonstrate the workflow again with whatever changes you've learned. Tukido **merges** the new demonstration into the existing skill. it doesn't hard-replace. existing structure is preserved, new steps get integrated.
 
 this is how skills evolve. the first version is the rough cut. after two or three re-records, the skill knows the edge cases you've actually hit.
 
@@ -157,7 +157,7 @@ once the skill is working for you, give it to your team:
 
 pick the scope:
 
-- **org**: only people on your Implexa workspace can run it. good for skills with internal context.
+- **org**: only people on your Tukido workspace can run it. good for skills with internal context.
 - **universal**: anyone with the link can run it; appears in the public library. good for generic workflows other teams might want.
 
 you get back a link like `https://app.implexa.ai/s/abc123`. drop it in Slack, email, doc, wherever. anyone who clicks it can run the skill in their own Claude Code without copying any files.

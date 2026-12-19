@@ -18,12 +18,12 @@ import { listGuides } from "@/lib/guides";
 export const metadata: Metadata = {
   title: "resources",
   description:
-    "the implexa content hub: build-solo guides, explainers on Claude skills and SKILL.md, and cornerstone deep dives on cross-vendor skill discovery.",
+    "the Tukido content hub: build-solo guides, explainers on Claude skills and SKILL.md, and cornerstone deep dives on cross-vendor skill discovery.",
   alternates: {
     canonical: "/resources",
     types: {
       "application/rss+xml": [
-        { url: "/resources/feed.xml", title: "implexa resources" },
+        { url: "/resources/feed.xml", title: "Tukido resources" },
       ],
     },
   },

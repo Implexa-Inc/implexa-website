@@ -8,7 +8,7 @@ reelHook: "backend"
 tags: ["day-3", "backend", "supabase", "stripe", "auth", "payments", "solo-founder"]
 ---
 
-# Day 3 — Backend, Demystified (Implexa AI Guide)
+# Day 3 — Backend, Demystified (Tukido AI Guide)
 
 *Part of the 7-day "ship a real app this week" series. Day 3 of YOU building a $Bn company, solo.*
 

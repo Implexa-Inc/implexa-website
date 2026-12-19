@@ -48,7 +48,7 @@ The practical upshot is that you choose the scope to choose the audience. Your o
 
 You install it the same way you would your own, by putting the skill folder in one of the scopes Claude reads, and then it triggers like any other skill. The harder part is finding one worth installing.
 
-Open-source libraries on GitHub collect hundreds of skills, and Anthropic ships a built-in set plus a format reference. The catch with a raw folder of community skills is that they all look equally trustworthy on disk, even the ones that quietly waste a turn. That is the gap a ranked index closes: [implexa](/) scores skills by whether they actually finished the job when someone ran them, so you pick by outcome instead of by filename, and it applies the skill in whatever agent you are already using. For where to browse, see [where to find Claude skills](/blog/where-to-find-claude-skills).
+Open-source libraries on GitHub collect hundreds of skills, and Anthropic ships a built-in set plus a format reference. The catch with a raw folder of community skills is that they all look equally trustworthy on disk, even the ones that quietly waste a turn. That is the gap a ranked index closes: [Tukido](/) scores skills by whether they actually finished the job when someone ran them, so you pick by outcome instead of by filename, and it applies the skill in whatever agent you are already using. For where to browse, see [where to find Claude skills](/blog/where-to-find-claude-skills).
 
 ## Why does my Claude skill not trigger?
 

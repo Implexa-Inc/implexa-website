@@ -44,7 +44,7 @@ export async function generateMetadata(props: {
       url,
       title,
       description,
-      siteName: "implexa",
+      siteName: "Tukido",
       publishedTime: resource.frontmatter.publishedAt,
       tags: resource.frontmatter.tags,
     },
@@ -93,7 +93,7 @@ export default async function ResourcePage(props: {
       tags,
     }),
     breadcrumbSchema([
-      { name: "implexa", url: absoluteUrl("/") },
+      { name: "Tukido", url: absoluteUrl("/") },
       { name: "resources", url: absoluteUrl("/resources") },
       { name: title, url: absoluteUrl(`/resources/${slug}`) },
     ]),

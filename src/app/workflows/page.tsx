@@ -40,7 +40,7 @@ export async function generateMetadata(props: {
     openGraph: {
       type: "website",
       url: absoluteUrl("/workflows"),
-      title: `${title} | implexa`,
+      title: `${title} | Tukido`,
       description:
         "AI agents organized around real queries, built from verified skills, runnable on a schedule in your own Claude or Codex. Browse the catalog and build in one line.",
     },
@@ -209,7 +209,7 @@ export default async function WorkflowsPage(props: {
       },
     },
     breadcrumbSchema([
-      { name: "implexa", url: absoluteUrl("/") },
+      { name: "Tukido", url: absoluteUrl("/") },
       { name: "agents", url: absoluteUrl("/workflows") },
     ]),
   );

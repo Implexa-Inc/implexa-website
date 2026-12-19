@@ -130,13 +130,13 @@ for (const tool of tools) {
 const spec = {
   openapi: "3.1.0",
   info: {
-    title: "implexa MCP tool catalog",
+    title: "Tukido MCP tool catalog",
     // Lowercase voice to match the site. No em-dashes.
     description:
-      "machine-readable catalog of the implexa MCP server. implexa is google + wikipedia for SKILL.md, cross-vendor. these tools run over a single streamable-http MCP endpoint, not as separate REST routes. each path below documents one MCP tool: its name (operationId), what it does (description), and its input shape (requestBody). call them through an MCP client (claude code, codex, cursor, gemini cli) or the claude.ai connector, not as plain HTTP POSTs.",
+      "machine-readable catalog of the Tukido MCP server. Tukido is google + wikipedia for SKILL.md, cross-vendor. these tools run over a single streamable-http MCP endpoint, not as separate REST routes. each path below documents one MCP tool: its name (operationId), what it does (description), and its input shape (requestBody). call them through an MCP client (claude code, codex, cursor, gemini cli) or the claude.ai connector, not as plain HTTP POSTs.",
     version: "0.1.0",
     contact: {
-      name: "implexa",
+      name: "Tukido",
       email: "founder@implexa.ai",
       url: "https://implexa.ai/developers",
     },
@@ -147,18 +147,18 @@ const spec = {
   servers: [
     {
       url: SERVER_URL,
-      description: "implexa MCP server (streamable-http transport)",
+      description: "Tukido MCP server (streamable-http transport)",
     },
   ],
   externalDocs: {
-    description: "implexa developers + MCP integration",
+    description: "Tukido developers + MCP integration",
     url: "https://implexa.ai/developers",
   },
   tags: [
     {
       name: "mcp-tools",
       description:
-        "tools exposed over the implexa MCP server. invoke via an MCP client, not raw HTTP.",
+        "tools exposed over the Tukido MCP server. invoke via an MCP client, not raw HTTP.",
     },
   ],
   components: {

@@ -58,9 +58,9 @@ Start with your actual bottleneck, install one skill against it, and only add th
 
 If you write code all day, the honest starting five are Skill Creator, Superpowers, a memory skill, a docs skill, and one design skill matched to your stack. That covers most of a working day and still leaves budget for the one or two situational skills you will inevitably want.
 
-## How does implexa decide what is "best"?
+## How does Tukido decide what is "best"?
 
-implexa ranks skills by what actually gets run and delivered, not by how loud the launch post was. Star counts and install numbers measure curiosity. They do not measure whether a skill still produced a result in week two. SkillRank leans on real run outcomes, and the cross-vendor index searches Anthropic's library, the Claude Code marketplace, GitHub, and third-party catalogs together, so a recommendation is not trapped inside one registry's bubble. If you want to see the raw universe of what is out there before you filter, our guide to [where to find Claude Skills](/blog/where-to-find-claude-skills) maps all seven sources.
+Tukido ranks skills by what actually gets run and delivered, not by how loud the launch post was. Star counts and install numbers measure curiosity. They do not measure whether a skill still produced a result in week two. SkillRank leans on real run outcomes, and the cross-vendor index searches Anthropic's library, the Claude Code marketplace, GitHub, and third-party catalogs together, so a recommendation is not trapped inside one registry's bubble. If you want to see the raw universe of what is out there before you filter, our guide to [where to find Claude Skills](/blog/where-to-find-claude-skills) maps all seven sources.
 
 Treat any "best skills" list, this one included, as a starting shortlist, then trust the ones that survive contact with your real work.
 

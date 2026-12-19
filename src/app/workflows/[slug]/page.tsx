@@ -384,7 +384,7 @@ export default async function WorkflowDetailPage(props: {
       url: pageUrl,
     },
     breadcrumbSchema([
-      { name: "implexa", url: absoluteUrl("/") },
+      { name: "Tukido", url: absoluteUrl("/") },
       { name: "agents", url: absoluteUrl("/workflows") },
       { name: queryIsH1 ? query : w.name, url: pageUrl },
     ]),

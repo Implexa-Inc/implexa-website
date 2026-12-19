@@ -8,7 +8,7 @@ tags: ["claude-code", "settings", "configuration", "permissions", "hooks"]
 
 Claude Code reads its behavior from a file called `settings.json`: what it can run without stopping to ask, which environment variables every session inherits, which model it defaults to, and what fires on each lifecycle event. Most people meet this file the first time Claude Code interrupts a run to ask permission for a command they trust, and they go looking for the switch that makes the interruption stop. That switch lives here. This guide walks the file top to bottom, grounded in the [official settings reference](https://code.claude.com/docs/en/settings), and shows the handful of keys that matter for day-to-day work before the long tail of managed-policy options nobody touches.
 
-We run Claude Code unattended at implexa, hundreds of scheduled agent runs a week with no human at the keyboard, and `settings.json` is the difference between a run that finishes and a run that hangs on a permission prompt at 3am. So the advice below is not theoretical.
+We run Claude Code unattended at Tukido, hundreds of scheduled agent runs a week with no human at the keyboard, and `settings.json` is the difference between a run that finishes and a run that hangs on a permission prompt at 3am. So the advice below is not theoretical.
 
 ## What is the Claude Code settings.json file?
 

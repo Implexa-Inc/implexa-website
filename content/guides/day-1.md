@@ -8,7 +8,7 @@ reelHook: "Claude"
 tags: ["day-1", "claude-code", "vercel", "github", "solo-founder", "no-code"]
 ---
 
-# Day 1 — The Live URL First (Implexa AI Guide)
+# Day 1 — The Live URL First (Tukido AI Guide)
 
 *Part of the 7-day "ship a real app this week" series. Day 1 of YOU building a $Bn company, solo.*
 
@@ -85,9 +85,9 @@ You'll spend more than $20 in the next month on coffee, food delivery, or app su
 
 In the Claude Code chat box, write one sentence about what you want. Not a spec. Not a PRD. One sentence.
 
-A real example — my Day 1 prompt for the Implexa landing page:
+Here’s my Day 1 landing page prompt, updated with the Tukido name.
 
-> *"Make me a landing page for my AI startup called Implexa. It records your work on Claude and turns it into reusable skills your team can run. The page should have a hero, a 3-feature section, and an email signup."*
+> *"Make me a landing page for my AI startup called Tukido. It records your work on Claude and turns it into reusable skills your team can run. The page should have a hero, a 3-feature section, and an email signup."*
 
 That's the whole prompt. Hit enter. Claude will:
 1. Decide on a framework (usually Next.js for landing pages, sometimes Astro or just static HTML)

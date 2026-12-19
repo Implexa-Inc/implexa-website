@@ -48,7 +48,7 @@ The durable answer is to stop treating "install" as the only way to use a skill.
 
 That flips the question. Instead of "how many skills can I install before it breaks," you ask "which handful do I use every day, and how do I pull the rest in only when a task calls for it." The daily drivers stay installed. Everything else lives in a searchable index you query in the moment and apply inline, no install, no permanent budget cost. Your listing budget stops being a scarce resource you ration and starts being a small, stable set you actually curated.
 
-This is exactly the model [implexa](/) is built on: one ranked index across the major skill sources, searched from inside Claude Code, applied inline. You keep your system prompt lean and still reach 22,000+ skills when you need them.
+This is exactly the model [Tukido](/) is built on: one ranked index across the major skill sources, searched from inside Claude Code, applied inline. You keep your system prompt lean and still reach 22,000+ skills when you need them.
 
 ## Which skills earn a permanent slot
 

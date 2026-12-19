@@ -8,7 +8,7 @@ reelHook: "ship"
 tags: ["day-6", "ship", "fullstack", "nextjs", "supabase", "vercel", "claude-code", "codex", "solo-founder"]
 ---
 
-# Day 6 — Ship Day: End-to-End (Implexa AI Guide)
+# Day 6 — Ship Day: End-to-End (Tukido AI Guide)
 
 *Part of the 7-day "ship a real app this week" series. Day 6 of YOU building a $Bn company, solo.*
 

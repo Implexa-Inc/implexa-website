@@ -83,7 +83,7 @@ A realistic shape looks like this. Your CLAUDE.md tells Claude that this is a pn
 
 Say you have made the call. Your instruction is really a procedure, so it wants to be a skill rather than a line in CLAUDE.md. Now you hit the wall the tutorials skip.
 
-There are tens of thousands of skills scattered across Anthropic, the community marketplaces, GitHub, and a handful of vendor directories, and quality is wildly uneven. Plenty are a saved prompt wearing a `SKILL.md` costume. You cannot tell from a name whether one is sharp or whether it will quietly drift the first time an input changes. That discovery-and-trust problem is the one implexa works on: a [skill graph](/resources/what-is-a-skill-graph) indexes skills across every vendor, and [SkillRank](/resources/skill-rank) scores them on real outcomes so you install the one that works instead of the one that ranked first alphabetically. Deciding SKILL.md over CLAUDE.md is the easy half. Finding the right skill is where the week goes.
+There are tens of thousands of skills scattered across Anthropic, the community marketplaces, GitHub, and a handful of vendor directories, and quality is wildly uneven. Plenty are a saved prompt wearing a `SKILL.md` costume. You cannot tell from a name whether one is sharp or whether it will quietly drift the first time an input changes. That discovery-and-trust problem is the one Tukido works on: a [skill graph](/resources/what-is-a-skill-graph) indexes skills across every vendor, and [SkillRank](/resources/skill-rank) scores them on real outcomes so you install the one that works instead of the one that ranked first alphabetically. Deciding SKILL.md over CLAUDE.md is the easy half. Finding the right skill is where the week goes.
 
 ## Frequently asked questions
 

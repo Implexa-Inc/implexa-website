@@ -56,7 +56,7 @@ The hard part of scheduling is not starting the run. It is everything around the
 
 Walk it through. A desktop task fires at 8am, drafts the thing perfectly, and then the output sits in a session you are not looking at. A routine runs in the cloud and emails you, but it also charges its own tokens, separate from the Claude subscription you already pay for. And none of the three knows the difference between "summarize my week" and "send this to the client," so a schedule that can take a consequential action is a schedule you cannot fully walk away from. An agent that runs unattended on a bad instruction does not fail loudly. It produces confident, wrong output every Monday until someone notices.
 
-This is the seam [implexa](/) sits in. It is a control plane for agents that run inside your own Claude or Codex, so the schedule fires on the subscription you already have rather than a metered cloud, the result lands somewhere you actually read, and a step that would send or publish something stops and waits for one tap of approval first. The scheduling primitive is the easy 20 percent. The delivery and the approval gate are the 80 percent that decide whether you trust the thing.
+This is the seam [Tukido](/) sits in. It is a control plane for agents that run inside your own Claude or Codex, so the schedule fires on the subscription you already have rather than a metered cloud, the result lands somewhere you actually read, and a step that would send or publish something stops and waits for one tap of approval first. The scheduling primitive is the easy 20 percent. The delivery and the approval gate are the 80 percent that decide whether you trust the thing.
 
 ## How do you go from a scheduled prompt to an agent you trust?
 
@@ -84,4 +84,4 @@ Desktop scheduled tasks and `/loop` run on the Claude subscription you already p
 
 ### How do I get the result of a scheduled run if I am not watching?
 
-Out of the box, the output stays in the session that ran it, so you have to go look. Delivering the result somewhere you read, and gating any risky step behind your approval, is the job of a control plane like implexa rather than the raw scheduler.
+Out of the box, the output stays in the session that ran it, so you have to go look. Delivering the result somewhere you read, and gating any risky step behind your approval, is the job of a control plane like Tukido rather than the raw scheduler.

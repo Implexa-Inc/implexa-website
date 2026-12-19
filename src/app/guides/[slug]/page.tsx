@@ -44,7 +44,7 @@ export async function generateMetadata(props: {
       url,
       title,
       description,
-      siteName: "implexa",
+      siteName: "Tukido",
       publishedTime: guide.frontmatter.publishedAt,
       tags: guide.frontmatter.tags,
     },
@@ -91,7 +91,7 @@ export default async function GuidePage(props: {
       section: "guides",
     }),
     breadcrumbSchema([
-      { name: "implexa", url: absoluteUrl("/") },
+      { name: "Tukido", url: absoluteUrl("/") },
       { name: "guides", url: absoluteUrl("/guides") },
       { name: title, url: absoluteUrl(`/guides/${slug}`) },
     ]),
