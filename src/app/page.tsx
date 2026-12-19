@@ -17,7 +17,6 @@ import { Separator } from "@/components/ui/separator";
 import { SearchBar } from "@/components/search-bar";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { CopyableInstall } from "@/components/copyable-install";
 import { AnimatedTerminal } from "@/components/animated-terminal";
 import { HeroHeadline } from "@/components/hero-headline";
 import { HeroBuildBox } from "@/components/hero-build-box";
@@ -84,14 +83,11 @@ async function fetchSkillCounts(): Promise<{ vetted: number; total: number }> {
   }
 }
 
-// The four scoped trust-rail claims. This copy is locked: it is the privacy
-// line scoped to accounts + credentials (never an unscoped "no data access"),
-// plus the free / unlimited / your-own-plan promises.
 const TRUST_RAIL = [
-  { icon: ShieldCheck, text: "We never touch your accounts or credentials" },
-  { icon: Plug, text: "No complex integrations to set up" },
-  { icon: InfinityIcon, text: "Unlimited agents, free" },
-  { icon: Wallet, text: "Just your Claude or Codex plan" },
+  { icon: ShieldCheck, text: "Review agent permissions in Setup" },
+  { icon: Plug, text: "Connect Claude or Codex" },
+  { icon: InfinityIcon, text: "Free desktop download" },
+  { icon: Wallet, text: "Third-party services may cost extra" },
 ];
 
 export default async function HomePage() {
@@ -143,7 +139,7 @@ export default async function HomePage() {
           <ul className="mt-6 space-y-1.5 max-w-md mx-auto text-left">
             {[
               "Works with the Claude or Codex subscription you already have",
-              "No new tools, no API integrations to wire up",
+              "See required tools and connections in Setup",
               "You describe the job. Tukido builds and runs the agent for you.",
             ].map((t) => (
               <li
@@ -492,8 +488,8 @@ export default async function HomePage() {
               },
               {
                 icon: ShieldCheck,
-                title: "We never touch your accounts",
-                body: "No passwords, no credentials, no contents of your work. No fragile integrations to set up.",
+                title: "Review access before you run",
+                body: "Depending on the job, an agent may need access to selected files, local commands or connected accounts. Check its requirements in Setup.",
                 color: "emerald" as const,
               },
               {
@@ -622,8 +618,7 @@ export default async function HomePage() {
         <Separator className="bg-zinc-900 mx-auto max-w-6xl" />
 
         {/* ============================================================
-            8 - FINAL CTA. install command + the realistic-time line +
-            the locked trust claims restated.
+            8 - Installation guide and setup expectations.
             ============================================================ */}
         <section className="mx-auto max-w-5xl px-4 sm:px-6 py-24">
           <div className="text-center mb-10">
@@ -631,13 +626,16 @@ export default async function HomePage() {
               Build your first agent
             </h2>
             <p className="text-lg text-zinc-400 max-w-2xl mx-auto leading-relaxed">
-              One command installs the plugin into your own Claude or Codex. Then
-              you describe a job and it runs. About 5 minutes to your first real
-              one.
+              See how Tukido Desktop connects to Claude or Codex, what it installs
+              and which permissions your agent may need.
             </p>
           </div>
 
-          <CopyableInstall />
+          <div className="text-center">
+            <Link href="/install" className="inline-flex items-center gap-2 rounded-md bg-white px-6 py-3 font-medium text-black hover:bg-zinc-200">
+              View installation guide <ArrowRight className="size-4" aria-hidden="true" />
+            </Link>
+          </div>
 
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 mt-10">
             {TRUST_RAIL.map(({ icon: Icon, text }) => (

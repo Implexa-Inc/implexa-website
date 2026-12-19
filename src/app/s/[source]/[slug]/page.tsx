@@ -1,3 +1,4 @@
+import { publicSource } from "@/lib/public-source";
 import { cache } from "react";
 import { isSkillIndexable } from "@/lib/skill-indexability";
 import Link from "next/link";
@@ -158,7 +159,7 @@ export async function generateMetadata(props: {
     skill?.description ||
     `${title} is a Claude skill${
       scoreNum !== null ? ` ranked ${scoreNum.toFixed(1)}/10 by SkillRank` : ""
-    }. install it to Claude Code, Codex, or Cursor in one click via Tukido.`;
+    }. Review the skill and its source before using it.`;
   const canonicalPath = `/s/${source}/${slug}`;
   // Keyword-led, benefit + trust title. Replaces the low-CTR "(source)" suffix
   // that wasted SERP pixels with a category + (for strong skills) a SkillRank
@@ -242,7 +243,7 @@ export default async function SkillDetailPage(props: {
   const description = skill.description ?? "";
   const content = skill.content ?? "";
   const sourceUrl =
-    skill.source_url ??
+    publicSource(skill.source_url) ??
     `https://github.com/search?q=path%3A**%2FSKILL.md+${encodeURIComponent(title)}`;
   const installs =
     typeof skill.install_count === "number" ? skill.install_count : null;
@@ -436,9 +437,10 @@ export default async function SkillDetailPage(props: {
           <SkillAgentBanner skillName={title} />
         </div>
 
-        {/* "run inline in claude" was removed: the page's job is to funnel into
-            building an AGENT from this skill (the banner above), not to teach the
-            old inline-run wedge. "view source" stays for the curious. */}
+        <p className="mb-3 text-sm text-zinc-400">
+          This catalog entry includes third-party material. Review its source before
+          following any instructions. Listing a skill does not verify its safety.
+        </p>
         <div className="flex flex-wrap items-start gap-4 mb-10">
           <Link
             href={sourceUrl}
@@ -452,7 +454,7 @@ export default async function SkillDetailPage(props: {
             })}
           >
             <ExternalLink className="size-4 mr-2" aria-hidden="true" />
-            view source
+            View source on {new URL(sourceUrl).hostname}
           </Link>
         </div>
 
@@ -526,10 +528,7 @@ export default async function SkillDetailPage(props: {
               full SKILL.md lives at the source
             </h2>
             <p className="text-sm text-zinc-400 mb-4">
-              we&apos;ve indexed the metadata for this skill but the body is
-              fetched on demand. click &quot;view source&quot; above to read
-              the canonical SKILL.md on {sourceLabel(source)}, or &quot;run inline in
-              claude&quot; to apply it without leaving your session.
+              Review the original skill and its permissions before using it.
             </p>
             <Link
               href={sourceUrl}
@@ -537,7 +536,7 @@ export default async function SkillDetailPage(props: {
               rel="noopener noreferrer"
               className="text-sm text-white hover:underline inline-flex items-center gap-1"
             >
-              read on {sourceLabel(source)}
+              Open {new URL(sourceUrl).hostname}
               <ExternalLink className="size-3" aria-hidden="true" />
             </Link>
           </div>
@@ -613,9 +612,8 @@ export default async function SkillDetailPage(props: {
           <p>
             don&apos;t have the plugin yet?{" "}
             <Link href="/install" className="text-white hover:underline">
-              install it
-            </Link>{" "}
-            then click &quot;run inline in claude&quot; again.
+              View the installation guide
+            </Link>
           </p>
         </div>
       </main>

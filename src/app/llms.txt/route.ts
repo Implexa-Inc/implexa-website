@@ -54,7 +54,7 @@ export async function GET(): Promise<Response> {
 - [homepage](${SITE_URL}/): search the full cross-vendor index, see what's trending
 - [scores](${SITE_URL}/scores): SkillRank leaderboard, top-rated skills across the index
 - [developers](${SITE_URL}/developers): API + MCP infrastructure for partner products
-- [install](${SITE_URL}/install): one curl per runtime, works in Claude Code, Codex, Cursor
+- [install](${SITE_URL}/install): Tukido Desktop for macOS and optional plugin setup for Claude Code or Codex
 - [search](${SITE_URL}/search): semantic search over every indexed SKILL.md
 - [resources](${SITE_URL}/resources): cornerstone articles on the skill graph, SKILL.md, ambient recommenders
 - [blog](${SITE_URL}/blog): explainers and tutorials

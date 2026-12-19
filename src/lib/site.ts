@@ -23,7 +23,7 @@ export function sourceLabel(source: string): string {
 
 export const SITE_TITLE = "Tukido: agents that run your business";
 export const SITE_DESCRIPTION =
-  "Describe a recurring job once and Tukido builds an agent that runs it every morning inside your own Claude or Codex, on your real data, and gets sharper every run. Unlimited agents, free, because they run on the subscription you already pay for. We never touch your accounts or credentials.";
+  "Describe a recurring job once and Tukido builds an agent that runs it every morning inside your own Claude or Codex, on your real data, and gets sharper every run. Unlimited agents, free, because they run on the subscription you already pay for. Review each agent’s access requirements in Setup.";
 
 export const TWITTER_HANDLE = "@ImplexaAI";
 

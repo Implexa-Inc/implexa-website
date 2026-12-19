@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowLeft, ArrowRight, Download } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Badge } from "@/components/ui/badge";
@@ -499,13 +499,8 @@ Trigger when the user mentions an upcoming meeting with a named company.
             </Section>
 
             <Section id="install" title="Install Tukido to record your first skill">
-              <pre className="bg-zinc-950 border border-zinc-900 rounded-lg p-4 text-sm font-mono overflow-x-auto leading-relaxed">
-                <span className="text-zinc-600">$</span>{" "}
-                <span className="text-emerald-400">curl</span> -fsSL{" "}
-                <span className="text-amber-400">https://core.implexa.ai/install.sh</span>{" "}
-                | <span className="text-emerald-400">bash</span>
-              </pre>
-              <p>This installs the plugin into Claude Code. Restart Claude, then run:</p>
+              <p>Follow the <Link href="/install" className="underline">Tukido installation guide</Link> for Claude Code.
+                Restart Claude Code after setup, then use this command in Claude Code.</p>
               <pre className="bg-zinc-950 border border-zinc-900 rounded-lg p-4 text-sm font-mono text-amber-300 overflow-x-auto leading-relaxed">
                 /implexa:record
               </pre>
@@ -523,8 +518,7 @@ Trigger when the user mentions an upcoming meeting with a named company.
                       "bg-white text-black hover:bg-zinc-200 h-11 px-5 inline-flex items-center gap-2",
                   })}
                 >
-                  <Download className="size-4" aria-hidden="true" />
-                  Install the plugin
+                  View installation guide
                 </Link>
                 <Link
                   href="/blog/how-to-create-a-claude-skill"

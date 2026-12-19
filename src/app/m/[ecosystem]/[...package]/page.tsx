@@ -1,3 +1,4 @@
+import { publicSource } from "@/lib/public-source";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -150,6 +151,8 @@ export default async function ModuleDetailPage(props: {
 
   const trust = trustTierStyle(verification.trust_tier);
   const registryUrl = ecosystemRegistryUrl(ecosystem, pkg);
+  const sourceUrl = publicSource(verification.source_url);
+  const licenseUrl = publicSource(verification.license_url);
   const language = ecosystemLanguage(ecosystem);
 
   // SoftwareSourceCode JSON-LD. Per schema.org, this is the right type for
@@ -164,8 +167,8 @@ export default async function ModuleDetailPage(props: {
     url: absoluteUrl(`/m/${ecosystem}/${pkg}`),
     programmingLanguage: language,
     version: verification.latest_version ?? verification.version_range ?? undefined,
-    license: verification.license_spdx ?? verification.license_url ?? undefined,
-    codeRepository: verification.source_url ?? undefined,
+    license: verification.license_spdx ?? licenseUrl,
+    codeRepository: sourceUrl,
     author: verification.author ? { name: verification.author } : undefined,
     registryUrl: registryUrl ?? undefined,
   });
@@ -241,9 +244,9 @@ export default async function ModuleDetailPage(props: {
               view on {ecosystem}
             </Link>
           ) : null}
-          {verification.source_url ? (
+          {sourceUrl ? (
             <Link
-              href={verification.source_url}
+              href={sourceUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-sm text-zinc-300 hover:text-white border border-zinc-800 hover:border-zinc-600 rounded-md px-4 py-2 transition-colors"
@@ -270,7 +273,7 @@ export default async function ModuleDetailPage(props: {
               <SignalRow
                 label="license"
                 value={verification.license_spdx}
-                href={verification.license_url}
+                href={licenseUrl}
               />
             ) : null}
 
@@ -310,7 +313,7 @@ export default async function ModuleDetailPage(props: {
               <SignalRow
                 label="openssf scorecard"
                 value={`${verification.scorecard.toFixed(1)} / 10`}
-                href={verification.scorecard_url}
+                href={publicSource(verification.scorecard_url)}
                 tone={
                   verification.scorecard >= 8
                     ? "good"

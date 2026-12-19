@@ -14,7 +14,6 @@ import {
 import { buttonVariants } from "@/components/ui/button";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { CopyableInstall } from "@/components/copyable-install";
 import { ExampleThoughtsBox } from "@/components/example-thoughts-box";
 import { BUILDER_THOUGHTS } from "@/lib/example-thoughts";
 import { absoluteUrl, DEFAULT_OG_IMAGE } from "@/lib/site";
@@ -42,12 +41,11 @@ export const metadata: Metadata = {
   },
 };
 
-// Locked scoped trust-rail claims, shared shape with the homepage hero.
 const TRUST_RAIL = [
-  { icon: ShieldCheck, text: "We never touch your accounts or credentials" },
-  { icon: Plug, text: "No complex integrations to set up" },
-  { icon: InfinityIcon, text: "Unlimited agents, free" },
-  { icon: Wallet, text: "Just your Claude or Codex plan" },
+  { icon: ShieldCheck, text: "Review agent permissions in Setup" },
+  { icon: Plug, text: "Connect Claude or Codex" },
+  { icon: InfinityIcon, text: "Free desktop download" },
+  { icon: Wallet, text: "Third-party services may cost extra" },
 ];
 
 export default function BuiltWithAiPage() {
@@ -101,7 +99,7 @@ export default function BuiltWithAiPage() {
                   "bg-white text-black hover:bg-zinc-200 h-12 px-6 text-base inline-flex items-center gap-2",
               })}
             >
-              Build your first agent
+              View installation guide
               <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
             <Link
@@ -337,13 +335,16 @@ export default function BuiltWithAiPage() {
               Let AI run the business around your app
             </h2>
             <p className="text-lg text-zinc-400 max-w-2xl mx-auto leading-relaxed">
-              One command installs the plugin into your own Claude or Codex. Then
-              you describe a job and it runs. About 5 minutes to your first real
-              one.
+              See how Tukido Desktop connects to Claude or Codex, what it installs
+              and which permissions your agent may need.
             </p>
           </div>
 
-          <CopyableInstall />
+          <div className="text-center">
+            <Link href="/install" className="inline-flex items-center gap-2 rounded-md bg-white px-6 py-3 font-medium text-black hover:bg-zinc-200">
+              View installation guide <ArrowRight className="size-4" aria-hidden="true" />
+            </Link>
+          </div>
 
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 mt-10">
             {TRUST_RAIL.map(({ icon: Icon, text }) => (
