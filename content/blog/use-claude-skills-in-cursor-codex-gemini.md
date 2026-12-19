@@ -41,7 +41,7 @@ Symlinks help a little. You can point `.codex/skills` at `.claude/skills` so bot
 
 ## The cross-vendor way
 
-The better model is one ranked source that every agent reads from, instead of N copies you sync by hand. That is what [Implexa](/) does: it indexes skills across vendors, ranks them by whether they actually worked, and applies them in whatever agent you are in. You find a skill once and run it anywhere, and the ranking sharpens as more builders run the same skill.
+The better model is one ranked source that every agent reads from, instead of N copies you sync by hand. That is what [Tukido](/) does: it indexes skills across vendors, ranks them by whether they actually worked, and applies them in whatever agent you are in. You find a skill once and run it anywhere, and the ranking sharpens as more builders run the same skill.
 
 This matters more than convenience. A folder of copied files treats every skill as equal. A ranked index knows which skill shipped the job and which one wasted a turn, because it sees the outcome, not just the file. That signal is something a local folder can never have. You can see the rankings on the [skill leaderboard](/scores), and for whole recurring jobs there are [workflows](/workflows) that stitch several ranked skills into one scheduled run.
 
@@ -62,7 +62,7 @@ Put it in `.claude/skills/` or the cross-client `.agents/skills/` folder. Cursor
 Hardcoding a vendor-specific tool name, command, or path in the body. Keep the steps tool-agnostic and the skill travels between agents cleanly.
 
 **How do I know a skill is actually good before I use it?**
-The file format does not tell you. That is what ranking is for: Implexa scores skills on whether they worked across real runs, so you pick by outcome instead of by guess. Browse the [top skills](/scores) to compare.
+The file format does not tell you. That is what ranking is for: Tukido scores skills on whether they worked across real runs, so you pick by outcome instead of by guess. Browse the [top skills](/scores) to compare.
 
 ## The takeaway
 

@@ -30,13 +30,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: absoluteUrl("/built-with-ai"),
-    title: `${TITLE} | implexa`,
+    title: `${TITLE} | Tukido`,
     description: DESCRIPTION,
     images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${TITLE} | implexa`,
+    title: `${TITLE} | Tukido`,
     description: DESCRIPTION,
     images: [DEFAULT_OG_IMAGE.url],
   },

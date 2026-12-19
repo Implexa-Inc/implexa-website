@@ -74,9 +74,9 @@ The moment you run an agent without a human watching, tool approval stops protec
 
 This is the same wall people hit when they [schedule Claude Code](/blog/schedule-claude-code) to run on a cadence. Pre-authorize too little and the agent freezes on the first tool call. Pre-authorize too much, like open `Bash`, and an unattended agent can do real damage from one bad instruction. The fix is narrow allow-lists: name the exact commands and paths the job needs and nothing else. An agent that runs while you sleep is only as safe as the boundary you drew around it before you went to bed.
 
-## What implexa does with this
+## What Tukido does with this
 
-implexa runs on top of exactly this machinery, so you do not have to touch the SDK to get a running agent. [implexa](/) is a control plane for agents that run inside your own Claude or Codex. You build an agent in plain English, it runs on the AI subscription you already pay for, and implexa handles the scheduling, the permission boundaries, and the record of what each run did. The agent loop underneath is the same one the Agent SDK exposes; the difference is you never open an editor. For a solo founder who wants agents doing real work without becoming an SDK developer, that is the point.
+Tukido runs on top of exactly this machinery, so you do not have to touch the SDK to get a running agent. [Tukido](/) is a control plane for agents that run inside your own Claude or Codex. You build an agent in plain English, it runs on the AI subscription you already pay for, and Tukido handles the scheduling, the permission boundaries, and the record of what each run did. The agent loop underneath is the same one the Agent SDK exposes; the difference is you never open an editor. For a solo founder who wants agents doing real work without becoming an SDK developer, that is the point.
 
 ## FAQ
 

@@ -50,7 +50,7 @@ The other thing, less glamorous and more important, is that Claude Code already 
 
 A no-code builder is a separate platform you log into, configure, and feed your data and your passwords. The agent lives there. With Claude, the agent runs inside the Claude you already use, on your own subscription, and it never has to leave.
 
-That gap sounds small until you think about credentials. To make a typical no-code agent useful, you connect your email, your CRM, your bank-adjacent tools, and those connections sit on someone else's servers. Building the agent in your own Claude keeps the work on your machine and in your account. This is the seam [implexa](/) sits in: it is a control plane for agents that run inside your own Claude or Codex, so you can build and schedule one without handing your logins to a new vendor. The core single-user product is free, because the agent is running on the AI subscription you are already paying for, not on ours.
+That gap sounds small until you think about credentials. To make a typical no-code agent useful, you connect your email, your CRM, your bank-adjacent tools, and those connections sit on someone else's servers. Building the agent in your own Claude keeps the work on your machine and in your account. This is the seam [Tukido](/) sits in: it is a control plane for agents that run inside your own Claude or Codex, so you can build and schedule one without handing your logins to a new vendor. The core single-user product is free, because the agent is running on the AI subscription you are already paying for, not on ours.
 
 ## What are the common mistakes when building your first agent?
 

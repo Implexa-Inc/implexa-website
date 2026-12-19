@@ -8,7 +8,7 @@ reelHook: "frontend"
 tags: ["day-2", "frontend", "nextjs", "tailwind", "taste", "solo-founder"]
 ---
 
-# Day 2 — Frontend, Demystified (Implexa AI Guide)
+# Day 2 — Frontend, Demystified (Tukido AI Guide)
 
 *Part of the 7-day "ship a real app this week" series. Day 2 of YOU building a $Bn company, solo.*
 

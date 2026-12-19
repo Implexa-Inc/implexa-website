@@ -35,14 +35,14 @@ export const metadata: Metadata = {
   // pages with 0 clicks). New positioning: /claude-skills = transactional
   // "browse + use" landing. /blog/what-are-claude-skills = informational
   // "what + why" explainer.
-  title: "Claude skills marketplace: 40,000+ ranked and runnable | implexa",
+  title: "Claude skills marketplace: 40,000+ ranked and runnable | Tukido",
   description:
     "Browse, search, and run any of 40,000+ ranked Claude skills inline. No install per skill. Cross-vendor index across Anthropic, Smithery, ClawHub, Skills.sh, and GitHub, ranked by SkillRank.",
   alternates: { canonical: "/claude-skills" },
   openGraph: {
     type: "article",
     url: absoluteUrl("/claude-skills"),
-    title: "Claude skills marketplace: 40,000+ ranked and runnable | implexa",
+    title: "Claude skills marketplace: 40,000+ ranked and runnable | Tukido",
     description:
       "Browse + run any of 40,000+ ranked Claude skills inline, no install per skill. Cross-vendor index across Anthropic, Smithery, ClawHub, Skills.sh, GitHub.",
   },
@@ -116,7 +116,7 @@ export default function ClaudeSkillsPage() {
   const ldJson = jsonLdGraph(
     articleNode,
     breadcrumbSchema([
-      { name: "implexa", url: absoluteUrl("/") },
+      { name: "Tukido", url: absoluteUrl("/") },
       { name: "claude skills", url: articleUrl },
     ]),
   );

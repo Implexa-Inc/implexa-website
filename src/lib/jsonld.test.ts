@@ -18,7 +18,15 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { howToSchema } from './jsonld.ts';
+import { howToSchema, softwareApplicationSchema } from './jsonld.ts';
+
+test('the source label uses Tukido while catalog URLs retain the source ID', () => {
+  const schema = softwareApplicationSchema({ source: 'implexa', slug: 'first-steps' });
+  assert.match(String(schema['@id']), /\/s\/implexa\/first-steps$/);
+  assert.match(String(schema.description), /from Tukido\./);
+  const external = softwareApplicationSchema({ source: 'community', slug: 'first-steps' });
+  assert.match(String(external.description), /from community\./);
+});
 
 const STEPS = [
   { name: 'Step one', description: 'Do the first thing.' },

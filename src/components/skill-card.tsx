@@ -1,3 +1,4 @@
+import { sourceLabel } from "@/lib/site";
 import Link from "next/link";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -31,12 +32,12 @@ export function SkillCard({ skill }: { skill: SkillCardData }) {
               variant="outline"
               className="text-[10px] uppercase tracking-wider border-zinc-800 text-zinc-400"
             >
-              {skill.source}
+              {sourceLabel(skill.source)}
             </Badge>
             <div className="flex items-center gap-1.5">
               {badge ? (
                 <span
-                  title={`implexa score ${badge.label}/10`}
+                  title={`Tukido score ${badge.label}/10`}
                   className={`inline-flex items-center justify-center px-1.5 py-0.5 rounded border text-[10px] tabular-nums ${badge.className}`}
                 >
                   {badge.label}

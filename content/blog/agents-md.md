@@ -32,13 +32,13 @@ The build and test commands matter most. An agent that knows `pnpm test` runs yo
 
 After that, write down the things that trip agents up. If your dependency versions differ from what the model was trained on, say so. GitHub studied more than 2,500 repositories with AGENTS.md files and found the useful ones are specific and short, while the weak ones are either empty boilerplate or a wall of text nobody, human or machine, ever reads. Aim for the version a new contributor would actually find useful on their first day.
 
-Here is a small real example. The implexa marketing site runs on a build of Next.js with breaking changes from the public docs, so its AGENTS.md is two sentences: it warns the agent that this is not the Next.js it remembers, and tells it to read the local docs in `node_modules` before writing any code. That single instruction heads off a whole class of confidently wrong edits.
+Here is a small real example. The Tukido marketing site runs on a build of Next.js with breaking changes from the public docs, so its AGENTS.md is two sentences: it warns the agent that this is not the Next.js it remembers, and tells it to read the local docs in `node_modules` before writing any code. That single instruction heads off a whole class of confidently wrong edits.
 
 ## AGENTS.md vs CLAUDE.md vs README
 
 The three files look similar and serve different readers. README.md is for the human who just cloned your repo. AGENTS.md is the cross-tool instruction file read by Codex, Cursor, GitHub Copilot, Windsurf, and the rest. CLAUDE.md is Claude Code's own memory file, with a few features the open format does not have, such as `@import` references and path-scoped rules.
 
-The catch that surprises people is that Claude Code does not read AGENTS.md on its own. So if you keep both ecosystems happy, do not maintain two copies. Make AGENTS.md the single source of truth and let CLAUDE.md be a one-line wrapper that imports it. The implexa site does exactly this; its entire CLAUDE.md is the line `@AGENTS.md`. Codex and Cursor read AGENTS.md directly, Claude Code reads it through the import, and there is one file to update.
+The catch that surprises people is that Claude Code does not read AGENTS.md on its own. So if you keep both ecosystems happy, do not maintain two copies. Make AGENTS.md the single source of truth and let CLAUDE.md be a one-line wrapper that imports it. The Tukido site does exactly this; its entire CLAUDE.md is the line `@AGENTS.md`. Codex and Cursor read AGENTS.md directly, Claude Code reads it through the import, and there is one file to update.
 
 Splitting README and AGENTS.md is not universally loved. There is a long Hacker News thread of engineers arguing the two should just be one file. The practical answer is that human onboarding prose and machine build commands optimize for different readers, so a single document trying to serve both usually serves neither well.
 

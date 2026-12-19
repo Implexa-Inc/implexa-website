@@ -108,7 +108,7 @@ Say you have made the call. Your task is about consistency, so you want a Skill.
 
 There are more than forty thousand Skills across Anthropic, the community marketplaces, GitHub, and a half-dozen vendor directories. Quality is uneven. Half of them are saved prompts wearing a `SKILL.md` costume. Discovery is a mess, and trust is worse: you cannot tell from a name whether a Skill is sharp or whether it will quietly drift the first time an input changes.
 
-This is the problem that appears *after* the Skills-vs-MCP decision, and it is the one implexa exists to solve. A [skill graph](/resources/what-is-a-skill-graph) indexes Skills across every vendor, and [SkillRank](/resources/skill-rank) scores them so you install the one that actually works instead of the one that ranked first alphabetically. Picking Skills over MCP is the easy half. Picking the right Skill is where most people lose the week.
+This is the problem that appears *after* the Skills-vs-MCP decision, and it is the one Tukido exists to solve. A [skill graph](/resources/what-is-a-skill-graph) indexes Skills across every vendor, and [SkillRank](/resources/skill-rank) scores them so you install the one that actually works instead of the one that ranked first alphabetically. Picking Skills over MCP is the easy half. Picking the right Skill is where most people lose the week.
 
 If you would rather write your own, the [step-by-step guide](/blog/how-to-create-a-claude-skill) walks through all six components. And if you are worried about loading too many, [how many Claude Skills is too many](/blog/how-many-claude-skills-is-too-many) covers the context budget.
 

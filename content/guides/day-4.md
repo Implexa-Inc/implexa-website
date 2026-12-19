@@ -8,7 +8,7 @@ reelHook: "git"
 tags: ["day-4", "git", "github", "version-control", "claude-code", "solo-founder"]
 ---
 
-# Day 4 — Git Is Your Time Machine (Implexa AI Guide)
+# Day 4 — Git Is Your Time Machine (Tukido AI Guide)
 
 *Part of the 7-day "ship a real app this week" series. Day 4 of YOU building a $Bn company, solo.*
 

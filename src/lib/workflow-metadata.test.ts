@@ -56,6 +56,12 @@ const WORKFLOW = (overrides: Record<string, unknown> = {}) => ({
   ...overrides,
 });
 
+test('Tukido agent previews retain the indexed workflow URL', () => {
+  const meta = buildWorkflowMetadata(WORKFLOW({ description: '' }), 'grow-instagram');
+  assert.equal(meta.openGraph?.title, 'Instagram growth pack | Tukido agent');
+  assert.equal(meta.alternates?.canonical, '/workflows/grow-instagram');
+});
+
 test('reviewed_indexable: no robots field is set (indexable)', () => {
   const meta = buildWorkflowMetadata(
     WORKFLOW({ publication_state: 'reviewed_indexable' }),

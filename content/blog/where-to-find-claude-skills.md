@@ -54,7 +54,7 @@ It is a thin layer, but a useful one early on, because the marketplace landscape
 
 ## 7. Cross-vendor search across every source
 
-The last place to look is a search layer that indexes all the others at once, which is what you reach for when the question stops being "where is a skill" and becomes "what is the best skill for this, anywhere." This is the discovery problem, and it is the one implexa was built for: one index across the official library, GitHub, and the major marketplaces, with a [SkillRank](/resources/skill-rank) score that ranks every skill on quality and relevance so you are not manually comparing forty repos. Skills surface inside Claude Code and Codex as you work and apply inline, so there is no copy-paste and no install step.
+The last place to look is a search layer that indexes all the others at once, which is what you reach for when the question stops being "where is a skill" and becomes "what is the best skill for this, anywhere." This is the discovery problem, and it is the one Tukido was built for: one index across the official library, GitHub, and the major marketplaces, with a [SkillRank](/resources/skill-rank) score that ranks every skill on quality and relevance so you are not manually comparing forty repos. Skills surface inside Claude Code and Codex as you work and apply inline, so there is no copy-paste and no install step.
 
 The shift this represents is the same one search engines made for the early web. When there were a hundred pages you used a directory. When there were a billion you needed a ranked index. Skills are somewhere past the directory stage now, and a [skill graph](/resources/what-is-a-skill-graph) that connects, scores, and composes them is what the next stage looks like.
 

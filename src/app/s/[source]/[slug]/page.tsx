@@ -21,7 +21,7 @@ import { SkillCard } from "@/components/skill-card";
 import { SkillAgentBanner } from "@/components/skill-agent-banner";
 import { ModuleCard } from "@/components/module-card";
 import type { TrustTier } from "@/lib/module-verification";
-import { absoluteUrl } from "@/lib/site";
+import { sourceLabel, absoluteUrl } from "@/lib/site";
 import {
   jsonLdGraph,
   breadcrumbSchema,
@@ -158,13 +158,13 @@ export async function generateMetadata(props: {
     skill?.description ||
     `${title} is a Claude skill${
       scoreNum !== null ? ` ranked ${scoreNum.toFixed(1)}/10 by SkillRank` : ""
-    }. install it to Claude Code, Codex, or Cursor in one click via implexa.`;
+    }. install it to Claude Code, Codex, or Cursor in one click via Tukido.`;
   const canonicalPath = `/s/${source}/${slug}`;
   // Keyword-led, benefit + trust title. Replaces the low-CTR "(source)" suffix
   // that wasted SERP pixels with a category + (for strong skills) a SkillRank
   // proof point. The template appends " | implexa".
   const pageTitle = `${title}: Claude skill${trust}`;
-  const socialTitle = `${pageTitle} | implexa`;
+  const socialTitle = `${pageTitle} | Tukido`;
 
   // ── EARN INDEXATION (2026-07-30 founder call) ──────────────────────────────
   //
@@ -271,9 +271,9 @@ export default async function SkillDetailPage(props: {
       last_seen_at: skill.last_seen_at,
     }),
     breadcrumbSchema([
-      { name: "implexa", url: absoluteUrl("/") },
+      { name: "Tukido", url: absoluteUrl("/") },
       { name: "skills", url: absoluteUrl("/search") },
-      { name: source, url: absoluteUrl(`/search?q=${encodeURIComponent(source)}`) },
+      { name: sourceLabel(source), url: absoluteUrl(`/search?q=${encodeURIComponent(source)}`) },
       { name: title, url: absoluteUrl(`/s/${source}/${slug}`) },
     ]),
   ];
@@ -365,7 +365,7 @@ export default async function SkillDetailPage(props: {
         name: title,
         description:
           description ||
-          `How to use the ${title} skill from ${source}, indexed by implexa.`,
+          `How to use the ${title} skill from ${sourceLabel(source)}, indexed by Tukido.`,
         url: absoluteUrl(`/s/${source}/${slug}`),
         totalTime: procedure.totalTime ?? undefined,
         steps: procedure.steps,
@@ -408,7 +408,7 @@ export default async function SkillDetailPage(props: {
             variant="outline"
             className="text-[10px] uppercase tracking-wider border-zinc-800 text-zinc-400"
           >
-            {source}
+            {sourceLabel(source)}
           </Badge>
           {/* author byline. Linked to /u/<author> so each skill detail
               page becomes an inbound anchor to its author page, building
@@ -503,7 +503,7 @@ export default async function SkillDetailPage(props: {
             // version. Open-by-default for unenriched skills (above).
             <details className="group rounded-lg border border-zinc-900 bg-zinc-950">
               <summary className="cursor-pointer list-none px-4 py-3 text-sm text-zinc-400 hover:text-white inline-flex items-center justify-between w-full select-none">
-                <span>view original SKILL.md from {source}</span>
+                <span>view original SKILL.md from {sourceLabel(source)}</span>
                 <span className="text-[10px] uppercase tracking-wider text-zinc-600 group-open:hidden">
                   click to expand
                 </span>
@@ -528,7 +528,7 @@ export default async function SkillDetailPage(props: {
             <p className="text-sm text-zinc-400 mb-4">
               we&apos;ve indexed the metadata for this skill but the body is
               fetched on demand. click &quot;view source&quot; above to read
-              the canonical SKILL.md on {source}, or &quot;run inline in
+              the canonical SKILL.md on {sourceLabel(source)}, or &quot;run inline in
               claude&quot; to apply it without leaving your session.
             </p>
             <Link
@@ -537,7 +537,7 @@ export default async function SkillDetailPage(props: {
               rel="noopener noreferrer"
               className="text-sm text-white hover:underline inline-flex items-center gap-1"
             >
-              read on {source}
+              read on {sourceLabel(source)}
               <ExternalLink className="size-3" aria-hidden="true" />
             </Link>
           </div>
@@ -545,7 +545,7 @@ export default async function SkillDetailPage(props: {
 
         {/* verified modules rail. Shown only when the skill's frontmatter
             declares a `modules:` array. The procedure (this SKILL.md) +
-            its verified module pairs are the two halves of a v1 implexa
+            its verified module pairs are the two halves of a v1 Tukido
             skill: the procedure tells claude what to do, the modules tell
             it what code is safe to call. Hidden entirely on legacy /
             procedure-only skills — no empty state. */}
@@ -557,7 +557,7 @@ export default async function SkillDetailPage(props: {
                 verified modules
               </h2>
               <span className="text-xs text-zinc-500">
-                packages this skill wraps, with implexa trust tiers
+                packages this skill wraps, with Tukido trust tiers
               </span>
             </div>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

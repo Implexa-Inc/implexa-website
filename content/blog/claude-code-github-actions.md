@@ -102,7 +102,7 @@ For teams already on cloud infrastructure, the action also authenticates against
 
 ## How is this different from running Claude Code on a schedule?
 
-GitHub Actions is event driven: something happens in the repo, and Claude reacts to it. A [scheduled Claude Code run](/blog/schedule-claude-code) is time driven: it fires on a cron whether or not anything changed, which suits recurring jobs like a nightly dependency audit or a weekly report. They compose well. Use Actions for anything that responds to a PR or an issue, and a scheduler for the work that has no trigger except the clock. Running agents unattended is Implexa's whole reason to exist, and in practice most teams end up with both.
+GitHub Actions is event driven: something happens in the repo, and Claude reacts to it. A [scheduled Claude Code run](/blog/schedule-claude-code) is time driven: it fires on a cron whether or not anything changed, which suits recurring jobs like a nightly dependency audit or a weekly report. They compose well. Use Actions for anything that responds to a PR or an issue, and a scheduler for the work that has no trigger except the clock. Running agents unattended is Tukido's whole reason to exist, and in practice most teams end up with both.
 
 ## Frequently asked questions
 

@@ -59,7 +59,7 @@ Here is how a skill graph sits next to the neighboring structures it gets confus
 
 | structure | nodes | edges | question it answers | example |
 | --- | --- | --- | --- | --- |
-| skill graph | reusable capabilities (a SKILL.md) | composition, dependency, lineage, attribution | what can be done, and what composes with what | agentskills.io, implexa |
+| skill graph | reusable capabilities (a SKILL.md) | composition, dependency, lineage, attribution | what can be done, and what composes with what | agentskills.io, Tukido |
 | work graph | work items: tasks, projects, goals | assignment, dependency, hierarchy, rollup | what is being done, by whom, and its status | Asana Work Graph |
 | knowledge graph | facts and entities | semantic relations | what is true about these entities | Google Knowledge Graph |
 | skill library | skills, unlinked | none | which skills exist (a flat list) | a plain skills folder |
@@ -158,4 +158,4 @@ In HR tech, nodes are employee capabilities. In AI, nodes are agent workflows. T
 
 *related reading: [what are Claude skills](/blog/what-are-claude-skills), [how to create a Claude skill](/blog/how-to-create-a-claude-skill), [where to find Claude skills](/blog/where-to-find-claude-skills), [SkillRank](/resources/skill-rank), and [the two consolidation problems](/resources/two-consolidation-problems).*
 
-*if you want to capture your own workflows as skill graph nodes, [implexa](/) records one demonstration and emits a portable SKILL.md, which runs in Claude Code, Cursor, and 30+ other agents.*
+*if you want to capture your own workflows as skill graph nodes, [Tukido](/) records one demonstration and emits a portable SKILL.md, which runs in Claude Code, Cursor, and 30+ other agents.*

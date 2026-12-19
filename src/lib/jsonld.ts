@@ -17,7 +17,7 @@
 // ".ts" extension (not just "./site") so this file resolves under plain
 // `node --experimental-strip-types` in tests, not only Next's bundler --
 // see jsonld.test.ts.
-import { SITE_URL, SITE_NAME, SITE_DESCRIPTION, TWITTER_HANDLE } from "./site.ts";
+import { sourceLabel, SITE_URL, SITE_NAME, SITE_DESCRIPTION, TWITTER_HANDLE } from "./site.ts";
 
 // ── ID anchors used across schemas so cross-references resolve ─────────────
 const ORG_ID = `${SITE_URL}/#organization`;
@@ -119,7 +119,7 @@ export function softwareApplicationSchema(skill: SkillForSchema): JsonLdNode {
   const name = skill.name ?? skill.slug.replace(/-/g, " ");
   const description =
     skill.description ??
-    `${name}, a SKILL.md from ${skill.source}. one-click install to claude code, codex, or cursor via implexa.`;
+    `${name}, a SKILL.md from ${sourceLabel(skill.source)}. one-click install to claude code, codex, or cursor via Tukido.`;
 
   const node: JsonLdNode = {
     "@type": "SoftwareApplication",
@@ -255,7 +255,7 @@ export function scoresPageSchema(
     "@id": `${SITE_URL}/scores`,
     name: "top-rated skills",
     description:
-      "implexa SkillRank scores across the 11k+ cross-vendor index. multi-signal ranking from semantic match, tool overlap, cohort co-occurrence, and outcome attribution.",
+      "Tukido SkillRank scores across the 11k+ cross-vendor index. multi-signal ranking from semantic match, tool overlap, cohort co-occurrence, and outcome attribution.",
     url: `${SITE_URL}/scores`,
     isPartOf: { "@id": WEBSITE_ID },
     mainEntity: {

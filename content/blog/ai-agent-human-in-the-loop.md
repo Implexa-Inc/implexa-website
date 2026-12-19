@@ -56,7 +56,7 @@ That last one isn't hypothetical. The EU AI Act (Article 14), NIST's AI Risk Man
 
 My rule is simple: **the agent moves fast, and a human signs off where being wrong is costly.** The agent does the long, tedious work end to end. But "done" isn't the final word — there's a gate before the result ships, where a person looks at what it actually produced, not just whether it ran. (If you're new to wiring this up, our walkthrough on [how to build an AI agent with Claude](/blog/build-an-ai-agent-with-claude) covers the loop the gate sits on top of.)
 
-This is the whole reason [Implexa](/) exists as a control plane rather than another agent. The agent runs in your own environment, on your own model. Implexa is the layer that holds the consequential step behind a human approval, shows you the real output, and only lets it through when you say so. You keep the speed. You lose the silent failure you can't see.
+This is the whole reason [Tukido](/) exists as a control plane rather than another agent. The agent runs in your own environment, on your own model. Tukido is the layer that holds the consequential step behind a human approval, shows you the real output, and only lets it through when you say so. You keep the speed. You lose the silent failure you can't see.
 
 The research is consistent across all three findings: the score can lie, the clock can lie, and the success flag can lie. The output, checked by a person at the moment it matters, is the one thing that doesn't.
 

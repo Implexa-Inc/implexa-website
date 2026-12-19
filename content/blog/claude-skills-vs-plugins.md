@@ -59,7 +59,7 @@ Graduating is cheap. Copy the loose skill into a plugin directory, move any hook
 
 ## Using them together
 
-The clean setup is a skill built first and a plugin wrapped around it later, along with everything else that skill needs to work. implexa itself ships this way: it is a Claude Code plugin, and inside it are the skills that find and run agents, the commands that schedule them, and the MCP server that connects the whole thing to your library. You install one plugin and the skills come with it, versioned together, instead of chasing seven loose folders that drift out of sync by Thursday.
+The clean setup is a skill built first and a plugin wrapped around it later, along with everything else that skill needs to work. Tukido itself ships this way: it is a Claude Code plugin, and inside it are the skills that find and run agents, the commands that schedule them, and the MCP server that connects the whole thing to your library. You install one plugin and the skills come with it, versioned together, instead of chasing seven loose folders that drift out of sync by Thursday.
 
 That is the pattern to copy. Write the procedure as a skill so Claude does the task your way. When the skill needs a connection, a background watcher, or a scheduled trigger to be genuinely useful, bundle all of it into one plugin so installing the capability is a single named unit rather than a setup guide. The skill is the work. The plugin is how the work travels.
 
@@ -67,7 +67,7 @@ That is the pattern to copy. Write the procedure as a skill so Claude does the t
 
 Picking skill or plugin is the easy half; the hard half is knowing which skill is worth installing in the first place. As of mid-2026 there are more than forty thousand skills scattered across Anthropic, the community marketplaces, GitHub, and a handful of vendor directories, and quite a few are saved prompts wearing a `SKILL.md` costume. Packaging a weak skill as a tidy plugin just distributes the weakness faster. You cannot tell from a name whether a skill is sharp or whether it will drift the first time an input changes.
 
-This is the problem that shows up after the build-versus-package decision, and it is the one implexa is built for. A [skill graph](/resources/what-is-a-skill-graph) indexes skills across every vendor, and [SkillRank](/resources/skill-rank) scores them on whether they actually work, so you install the one that earns its place instead of the one that sorted first. Choosing how to ship a skill matters. Choosing a skill that is worth shipping matters more.
+This is the problem that shows up after the build-versus-package decision, and it is the one Tukido is built for. A [skill graph](/resources/what-is-a-skill-graph) indexes skills across every vendor, and [SkillRank](/resources/skill-rank) scores them on whether they actually work, so you install the one that earns its place instead of the one that sorted first. Choosing how to ship a skill matters. Choosing a skill that is worth shipping matters more.
 
 ## FAQ
 
@@ -93,4 +93,4 @@ Start with Anthropic's `claude-plugins-official` and `claude-community` marketpl
 
 ---
 
-The short version: write a skill when the problem is consistency, wrap it in a plugin when the problem is distribution, and let a real second user, not a plan, decide when to make the jump. Start at the [Claude skills pillar](/claude-skills) for the full map, or see how [implexa](/) sits above your skills and plugins to run them when you are not watching.
+The short version: write a skill when the problem is consistency, wrap it in a plugin when the problem is distribution, and let a real second user, not a plan, decide when to make the jump. Start at the [Claude skills pillar](/claude-skills) for the full map, or see how [Tukido](/) sits above your skills and plugins to run them when you are not watching.

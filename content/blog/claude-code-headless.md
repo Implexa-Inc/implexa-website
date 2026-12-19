@@ -92,7 +92,7 @@ The failures that hurt in headless mode are the quiet ones: the run does not err
 
 Headless mode is the primitive, not the product. It gives you one non-interactive run; everything around it (the trigger, the retries, the logging, the delivery of results) is yours to build.
 
-The decision comes down to the trigger. If the trigger is a code event, wire `claude -p` into your pipeline or use the prebuilt [GitHub Actions integration](/blog/claude-code-github-actions). If the trigger is time, cron calling `claude -p` works, though Claude Code also has native options I compared in [how to schedule Claude Code](/blog/schedule-claude-code). And if what you actually want is recurring agents with run history, failure alerts, and results delivered somewhere useful, without writing the wrapper scripts yourself, that orchestration layer is the thing [implexa](https://implexa.ai) exists to be.
+The decision comes down to the trigger. If the trigger is a code event, wire `claude -p` into your pipeline or use the prebuilt [GitHub Actions integration](/blog/claude-code-github-actions). If the trigger is time, cron calling `claude -p` works, though Claude Code also has native options I compared in [how to schedule Claude Code](/blog/schedule-claude-code). And if what you actually want is recurring agents with run history, failure alerts, and results delivered somewhere useful, without writing the wrapper scripts yourself, that orchestration layer is the thing [Tukido](https://implexa.ai) exists to be.
 
 For one-off scripting, skip the ceremony. `claude -p` with a couple of allow rules is genuinely enough.
 

@@ -1,3 +1,4 @@
+import { sourceLabel } from "@/lib/site";
 import { marked } from "marked";
 import { Badge } from "@/components/ui/badge";
 import { Sparkles } from "lucide-react";
@@ -53,7 +54,7 @@ export async function SkillEnrichmentPanel({
             className="bg-emerald-950/40 text-emerald-300 border-emerald-900 inline-flex items-center gap-1.5 text-[11px] uppercase tracking-wider"
           >
             <Sparkles className="size-3" aria-hidden="true" />
-            implexa-enriched
+            Tukido-enriched
           </Badge>
           <span className="text-[11px] text-zinc-600">
             canonical version
@@ -97,13 +98,13 @@ export async function SkillEnrichmentPanel({
         {author ? (
           <>
             by <span className="text-zinc-300">@{author}</span> (source:{" "}
-            <span className="text-zinc-300">{source}</span>), enriched by{" "}
-            <span className="text-zinc-300">implexa</span>
+            <span className="text-zinc-300">{sourceLabel(source)}</span>), enriched by{" "}
+            <span className="text-zinc-300">Tukido</span>
           </>
         ) : (
           <>
-            source: <span className="text-zinc-300">{source}</span>, enriched
-            by <span className="text-zinc-300">implexa</span>
+            source: <span className="text-zinc-300">{sourceLabel(source)}</span>, enriched
+            by <span className="text-zinc-300">Tukido</span>
           </>
         )}
       </div>

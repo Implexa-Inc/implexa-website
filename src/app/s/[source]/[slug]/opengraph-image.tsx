@@ -1,3 +1,4 @@
+import { sourceLabel } from "@/lib/site";
 import { ImageResponse } from "next/og";
 
 // Dynamic 1200×630 OG card per skill detail page. Renders skill.name +
@@ -13,7 +14,7 @@ import { ImageResponse } from "next/og";
 export const runtime = "edge";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "implexa skill";
+export const alt = "Tukido skill";
 
 type RouteParams = { source: string; slug: string };
 
@@ -130,7 +131,7 @@ export default async function Image(props: {
                 display: "flex",
               }}
             />
-            implexa
+            Tukido
           </div>
           <div
             style={{
@@ -144,7 +145,7 @@ export default async function Image(props: {
               letterSpacing: 1.5,
             }}
           >
-            {source}
+            {sourceLabel(source)}
           </div>
         </div>
 

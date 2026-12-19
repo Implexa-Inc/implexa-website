@@ -73,7 +73,7 @@ export function GET(): Response {
     $schema: `${SITE_URL}/.well-known/mcp.json`,
     name: "implexa",
     description:
-      "google + wikipedia for SKILL.md, cross-vendor. implexa indexes 40,000+ skills from anthropic, smithery, clawhub, skills.sh, agentskills.io, github, cursor, and continue, ranks them with SkillRank, and serves them over one MCP server. add it as a connector and your agent gains skill discovery + inline apply across the whole cross-vendor index.",
+      "google + wikipedia for SKILL.md, cross-vendor. Tukido indexes 40,000+ skills from anthropic, smithery, clawhub, skills.sh, agentskills.io, github, cursor, and continue, ranks them with SkillRank, and serves them over one MCP server. add it as a connector and your agent gains skill discovery + inline apply across the whole cross-vendor index.",
     version: "0.1.0",
     homepage: SITE_URL,
     documentation: `${SITE_URL}/developers`,

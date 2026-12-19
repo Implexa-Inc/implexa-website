@@ -74,7 +74,7 @@ Say you have made the call. Your task is about consistency, so you want a skill.
 
 There are more than forty thousand skills scattered across Anthropic, the community marketplaces, GitHub, and a handful of vendor directories. Quality is all over the map, and plenty of them are saved prompts wearing a `SKILL.md` costume. You cannot tell from a name whether one is sharp or whether it will quietly drift the first time an input shifts. Subagents have a gentler version of the same problem: the built-ins are solid, but a folder of half-remembered custom agents becomes its own maintenance tax.
 
-This is the problem that shows up after the skill-versus-subagent decision, and it is the one implexa is built for. A [skill graph](/resources/what-is-a-skill-graph) indexes skills across every vendor, and [SkillRank](/resources/skill-rank) scores them on whether they actually work, so you install the one that earns its place instead of the one that sorted first. Choosing a skill over a subagent is the easy half. Choosing the right one is where the week goes.
+This is the problem that shows up after the skill-versus-subagent decision, and it is the one Tukido is built for. A [skill graph](/resources/what-is-a-skill-graph) indexes skills across every vendor, and [SkillRank](/resources/skill-rank) scores them on whether they actually work, so you install the one that earns its place instead of the one that sorted first. Choosing a skill over a subagent is the easy half. Choosing the right one is where the week goes.
 
 ## FAQ
 

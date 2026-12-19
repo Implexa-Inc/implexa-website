@@ -146,7 +146,7 @@ export function PartnerWaitlistForm() {
           rows={4}
           minLength={20}
           maxLength={2000}
-          placeholder="how do you want to call implexa? ambient recommender in an IDE, ranking source for a marketplace, etc."
+          placeholder="how do you want to call Tukido? ambient recommender in an IDE, ranking source for a marketplace, etc."
           aria-invalid={errors.useCase ? "true" : undefined}
           aria-describedby={
             errors.useCase ? "waitlist-use-case-error" : undefined

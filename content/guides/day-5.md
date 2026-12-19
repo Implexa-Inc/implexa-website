@@ -8,7 +8,7 @@ reelHook: "deploy"
 tags: ["day-5", "deployment", "vercel", "localhost", "analytics", "solo-founder"]
 ---
 
-# Day 5 — Deployment, the Magic Moment (Implexa AI Guide)
+# Day 5 — Deployment, the Magic Moment (Tukido AI Guide)
 
 *Part of the 7-day "ship a real app this week" series. Day 5 of YOU building a $Bn company, solo.*
 

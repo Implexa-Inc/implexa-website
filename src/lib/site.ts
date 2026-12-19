@@ -15,6 +15,12 @@ const RAW = process.env.NEXT_PUBLIC_SITE_URL ?? "https://implexa.ai";
 export const SITE_URL = RAW.replace(/\/+$/, "");
 
 export const SITE_NAME = "Tukido";
+
+// The public catalog still uses the original source ID in filters and indexed URLs.
+export function sourceLabel(source: string): string {
+  return source === "implexa" ? SITE_NAME : source;
+}
+
 export const SITE_TITLE = "Tukido: agents that run your business";
 export const SITE_DESCRIPTION =
   "Describe a recurring job once and Tukido builds an agent that runs it every morning inside your own Claude or Codex, on your real data, and gets sharper every run. Unlimited agents, free, because they run on the subscription you already pay for. We never touch your accounts or credentials.";

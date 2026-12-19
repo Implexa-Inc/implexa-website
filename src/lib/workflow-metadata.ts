@@ -59,7 +59,7 @@ export function buildWorkflowMetadata(
     openGraph: {
       type: "article",
       url: absoluteUrl(`/workflows/${slug}`),
-      title: isQuery ? query : `${w.name} | implexa agent`,
+      title: isQuery ? query : `${w.name} | Tukido agent`,
       description: desc,
     },
     twitter: {

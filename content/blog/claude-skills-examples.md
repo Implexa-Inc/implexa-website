@@ -245,7 +245,7 @@ Copy any block above into `~/.claude/skills/<name>/SKILL.md`, then restart Claud
 
 Two of these examples, the flaky-test triage and the invoice organizer, include a decision-points section. That is the part most online examples skip, and it is what lets the skill make the right call when the input varies instead of asking you every time.
 
-If hand-writing the file feels like a chore, you can demonstrate the workflow once instead. Run [implexa](https://implexa.ai) and `/implexa:record`, do the task normally, and answer a few short questions about your decisions and output format. The skill gets authored from your real behavior, including the decision rationale these examples encode by hand. The full walkthrough is in [how to create a Claude Skill](/blog/how-to-create-a-claude-skill).
+If hand-writing the file feels like a chore, you can demonstrate the workflow once instead. Run [Tukido](https://implexa.ai) and `/implexa:record`, do the task normally, and answer a few short questions about your decisions and output format. The skill gets authored from your real behavior, including the decision rationale these examples encode by hand. The full walkthrough is in [how to create a Claude Skill](/blog/how-to-create-a-claude-skill).
 
 ## FAQ
 

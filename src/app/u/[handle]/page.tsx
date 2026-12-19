@@ -9,7 +9,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
-import { absoluteUrl, DEFAULT_OG_IMAGE } from "@/lib/site";
+import { sourceLabel, absoluteUrl, DEFAULT_OG_IMAGE } from "@/lib/site";
 import { jsonLdGraph, breadcrumbSchema } from "@/lib/jsonld";
 import { aggregateRepoMetrics } from "@/lib/parent-repo";
 
@@ -120,7 +120,7 @@ export async function generateMetadata(props: {
 
   const descBase = totalSkills > 0
     ? `${totalSkills} AI skill${totalSkills === 1 ? "" : "s"} by ${handle}, ranked by SkillRank across ${sources.length} source${sources.length === 1 ? "" : "s"}.${topScored ? ` Top scored: ${topScored.name ?? topScored.slug} at ${topScored.display_score?.toFixed(1)}/10.` : ""}`
-    : `contributor profile for ${handle} on implexa. browse + run any of 40k+ vetted AI skills indexed from anthropic, smithery, clawhub, skills.sh, and github.`;
+    : `contributor profile for ${handle} on Tukido. browse + run any of 40k+ vetted AI skills indexed from anthropic, smithery, clawhub, skills.sh, and github.`;
 
   return {
     title: titleBase,
@@ -132,7 +132,7 @@ export async function generateMetadata(props: {
     openGraph: {
       type: "profile",
       url: absoluteUrl(`/u/${handle}`),
-      title: titleBase + " | implexa",
+      title: titleBase + " | Tukido",
       description: descBase,
       images: [DEFAULT_OG_IMAGE],
     },
@@ -178,7 +178,7 @@ export default async function AuthorPage(props: {
 
   const ldJson = jsonLdGraph(
     breadcrumbSchema([
-      { name: "implexa", url: absoluteUrl("/") },
+      { name: "Tukido", url: absoluteUrl("/") },
       { name: "leaderboard", url: absoluteUrl("/scores") },
       { name: `@${handle}`, url: absoluteUrl(`/u/${handle}`) },
     ]),
@@ -207,7 +207,7 @@ export default async function AuthorPage(props: {
             </h1>
             <p className="text-sm sm:text-base text-zinc-400 leading-relaxed">
               {totalSkills > 0 ? (
-                <>contributor on implexa, with {totalSkills} skill{totalSkills === 1 ? "" : "s"} ranked by{" "}
+                <>contributor on Tukido, with {totalSkills} skill{totalSkills === 1 ? "" : "s"} ranked by{" "}
                   <Link
                     href="/resources/skill-rank"
                     className="text-zinc-300 hover:text-amber-300 transition-colors underline decoration-amber-400/40 decoration-1 underline-offset-2"
@@ -240,7 +240,7 @@ export default async function AuthorPage(props: {
                 variant="outline"
                 className="text-[10px] uppercase tracking-wider border-zinc-800 text-zinc-400"
               >
-                publishes to {src}
+                publishes to {sourceLabel(src)}
               </Badge>
             ))}
           </div>
@@ -296,7 +296,7 @@ export default async function AuthorPage(props: {
                         {s.display_score !== null ? s.display_score.toFixed(1) : "—"}
                       </td>
                       <td className="py-3 px-4">
-                        <span className="text-xs text-zinc-400 font-mono">{s.source}</span>
+                        <span className="text-xs text-zinc-400 font-mono">{sourceLabel(s.source)}</span>
                       </td>
                       <td className="py-3 px-4">
                         <Link

@@ -52,7 +52,7 @@ export async function generateMetadata(props: {
   const titleBase = `${pkg} (${ecosystem})`;
   const trustWord = verification?.trust_tier ?? "indexed";
   const description = verification
-    ? `${pkg} on ${ecosystem}, ${trustWord} by implexa. ${verification.license_spdx ?? "license unknown"}${
+    ? `${pkg} on ${ecosystem}, ${trustWord} by Tukido. ${verification.license_spdx ?? "license unknown"}${
         typeof verification.downloads_30d === "number"
           ? ` · ${verification.downloads_30d.toLocaleString()} downloads / 30d`
           : ""
@@ -61,7 +61,7 @@ export async function generateMetadata(props: {
           ? ` · ${verification.osv_count} known vulnerabilit${verification.osv_count === 1 ? "y" : "ies"}`
           : ""
       }.`
-    : `${pkg} on ${ecosystem}. verified module page on implexa.`;
+    : `${pkg} on ${ecosystem}. verified module page on Tukido.`;
 
   // Canonical = /m/<ecosystem>/<pkg>. Keep the literal pkg (slash included)
   // so npm scoped packages canonicalize to the URL the user actually visits.
@@ -75,13 +75,13 @@ export async function generateMetadata(props: {
     openGraph: {
       type: "article",
       url: absoluteUrl(canonicalPath),
-      title: `${titleBase} | implexa`,
+      title: `${titleBase} | Tukido`,
       description,
       images: [DEFAULT_OG_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${titleBase} | implexa`,
+      title: `${titleBase} | Tukido`,
       description,
       images: [DEFAULT_OG_IMAGE.url],
     },
@@ -173,7 +173,7 @@ export default async function ModuleDetailPage(props: {
   const ldJson = jsonLdGraph(
     sourceCodeSchema,
     breadcrumbSchema([
-      { name: "implexa", url: absoluteUrl("/") },
+      { name: "Tukido", url: absoluteUrl("/") },
       { name: "modules", url: absoluteUrl("/search?type=module") },
       { name: ecosystem, url: absoluteUrl(`/m/${ecosystem}`) },
       { name: pkg, url: absoluteUrl(`/m/${ecosystem}/${pkg}`) },
@@ -380,7 +380,7 @@ export default async function ModuleDetailPage(props: {
           <section className="mb-10">
             <div className="flex items-baseline justify-between mb-3">
               <h2 className="text-lg font-semibold text-white">
-                implexa pick
+                Tukido pick
               </h2>
               {editorial.curated_by ? (
                 <span className="text-xs text-zinc-500">
@@ -428,7 +428,7 @@ export default async function ModuleDetailPage(props: {
                 paired skills
               </h2>
               <span className="text-xs text-zinc-500">
-                implexa skills that declare this module
+                Tukido skills that declare this module
               </span>
             </div>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -461,7 +461,7 @@ export default async function ModuleDetailPage(props: {
                 </time>
               </>
             ) : (
-              <>verified by implexa</>
+              <>verified by Tukido</>
             )}
           </div>
           <Link

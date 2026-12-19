@@ -24,7 +24,7 @@ Claude Code reads skills from three locations, and the location decides who can 
 
 - **Personal skills** live in `~/.claude/skills/<name>/SKILL.md`. They follow you across every project on your machine. Use this scope for your own habits: a commit-message format, a code-review checklist, the way you like changelogs written.
 - **Project skills** live in `.claude/skills/<name>/SKILL.md` inside a repository. Because they are checked into the repo, everyone who clones it gets them. This is the scope for shared team conventions, the ones a new hire should inherit without a Slack thread.
-- **Plugin skills** ship inside an installed plugin. When you add a plugin to your Claude Code marketplace, its bundled skills become available alongside yours. This is how a tool like implexa adds a whole set of skills in one install rather than asking you to copy files by hand.
+- **Plugin skills** ship inside an installed plugin. When you add a plugin to your Claude Code marketplace, its bundled skills become available alongside yours. This is how a tool like Tukido adds a whole set of skills in one install rather than asking you to copy files by hand.
 
 When two skills could match the same request, project scope is the one your team standardizes on, so it is the safest place for anything that should stay consistent across people.
 

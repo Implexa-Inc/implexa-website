@@ -54,7 +54,7 @@ ${categories}
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>implexa resources</title>
+    <title>Tukido resources</title>
     <link>${SITE_URL}/resources</link>
     <atom:link href="${SITE_URL}/resources/feed.xml" rel="self" type="application/rss+xml" />
     <description>${xmlEscape(SITE_DESCRIPTION)}</description>

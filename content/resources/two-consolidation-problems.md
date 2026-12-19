@@ -59,7 +59,7 @@ This is a discovery problem. And it gets worse as problem A gets better.
 
 The easier it is to author a skill, the more skills exist. That's been the dynamic for every consolidation moment in software. WordPress made publishing easier, then content discovery became the bottleneck. npm made package authoring trivial, then trust and quality across 2.5M packages became the work. SKILL.md is now nearly boilerplate-free; you can write one in five minutes; the resulting catalog is going to grow fast.
 
-The cross-vendor index implexa runs already counts 40,000+ SKILL.md files across the public sources. That's after eighteen months of the format existing. If Anthropic ships the consolidation bcherny described and skill authoring becomes the canonical pattern, that number roughly doubles by year end. Multiply across runtimes (Codex, Cursor, Gemini, the long tail) and the skill ecosystem in 2027 is a thousand times the size of the 30 skills Anthropic shipped in their original release.
+The cross-vendor index Tukido runs already counts 40,000+ SKILL.md files across the public sources. That's after eighteen months of the format existing. If Anthropic ships the consolidation bcherny described and skill authoring becomes the canonical pattern, that number roughly doubles by year end. Multiply across runtimes (Codex, Cursor, Gemini, the long tail) and the skill ecosystem in 2027 is a thousand times the size of the 30 skills Anthropic shipped in their original release.
 
 Flat lists don't scale to that. And the existing discovery solutions are all flat lists.
 
@@ -96,13 +96,13 @@ None of these is trivial. All of them are needed.
 
 Here's why this is genuinely hard. SKILL.md frontmatter doesn't include quality metadata, and you can't trust author self-report. Every skill description claims it's great. Ranking has to come from observation: who ran this, did the procedure complete, did the user keep it, did the resulting work ship.
 
-That observation requires infrastructure that sits next to Claude Code while the user works. Which raises the privacy bar immediately: you can't justify watching every prompt unless you have a discard model that throws away everything that doesn't match a candidate skill. (The implexa stack does this server-side. The relevant function is fifteen lines, and the architectural call is to discard at the point of decision rather than log first and decide later.)
+That observation requires infrastructure that sits next to Claude Code while the user works. Which raises the privacy bar immediately: you can't justify watching every prompt unless you have a discard model that throws away everything that doesn't match a candidate skill. (The Tukido stack does this server-side. The relevant function is fifteen lines, and the architectural call is to discard at the point of decision rather than log first and decide later.)
 
 It also requires cross-vendor reach. An Anthropic-only ranker can't honestly rank skills published on Smithery or ClawHub; a Smithery-native ranker can't honestly rank Anthropic's. You need a neutral indexer that pulls from every source. That's a substrate role, not a product role.
 
-## one paragraph on implexa, then back to the argument
+## one paragraph on Tukido, then back to the argument
 
-Since I'm writing this and someone will ask: implexa is one attempt at problem B specifically. Cross-vendor index of 40,000+ skills, four-signal ranking via [SkillRank](/resources/skill-rank), one plugin, inline run without install. Proof of what's indexed and how it ranks is at [/scores](/scores). There are other reasonable shapes for solving discovery, and I'd be genuinely surprised if ours is the only one that exists in twelve months. The point of this post isn't the pitch; it's that the problem is real, distinct from the architecture consolidation, and underclaimed by the existing tooling.
+Since I'm writing this and someone will ask: Tukido is one attempt at problem B specifically. Cross-vendor index of 40,000+ skills, four-signal ranking via [SkillRank](/resources/skill-rank), one plugin, inline run without install. Proof of what's indexed and how it ranks is at [/scores](/scores). There are other reasonable shapes for solving discovery, and I'd be genuinely surprised if ours is the only one that exists in twelve months. The point of this post isn't the pitch; it's that the problem is real, distinct from the architecture consolidation, and underclaimed by the existing tooling.
 
 ## closing thought
 

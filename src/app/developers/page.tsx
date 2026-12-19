@@ -22,9 +22,9 @@ import { PartnerWaitlistForm } from "./waitlist-form";
 // CPU budget that drove the recent revalidate bumps (commit 605a77b).
 export const revalidate = 86400;
 
-const PAGE_TITLE = "implexa for builders, API + MCP infrastructure for skills";
+const PAGE_TITLE = "Tukido for builders, API + MCP infrastructure for skills";
 const PAGE_DESCRIPTION =
-  "implexa is a substrate of MCP tools for skill discovery, ranking, and remix across 40,000+ vetted skills. available via the implexa plugin today, direct API access via waitlist for partner products.";
+  "Tukido is a substrate of MCP tools for skill discovery, ranking, and remix across 40,000+ vetted skills. available via the Tukido plugin today, direct API access via waitlist for partner products.";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: absoluteUrl("/developers"),
-    title: `${PAGE_TITLE} | implexa`,
+    title: `${PAGE_TITLE} | Tukido`,
     description: PAGE_DESCRIPTION,
     images: [DEFAULT_OG_IMAGE],
   },
@@ -423,7 +423,7 @@ const PILLAR_ORDER: ToolCategory[] = [
 export default function DevelopersPage() {
   const ldJson = jsonLdGraph(
     breadcrumbSchema([
-      { name: "implexa", url: absoluteUrl("/") },
+      { name: "Tukido", url: absoluteUrl("/") },
       { name: "developers", url: absoluteUrl("/developers") },
     ]),
   );
@@ -445,11 +445,11 @@ export default function DevelopersPage() {
           <div className="flex items-center gap-3 mb-3">
             <Code2 className="size-6 text-zinc-400" aria-hidden="true" />
             <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight text-white">
-              implexa for builders
+              Tukido for builders
             </h1>
           </div>
           <p className="text-lg text-zinc-400 leading-relaxed max-w-3xl">
-            implexa is a substrate of MCP tools for skill discovery, ranking,
+            Tukido is a substrate of MCP tools for skill discovery, ranking,
             and remix. build with it.
           </p>
         </header>
@@ -465,7 +465,7 @@ export default function DevelopersPage() {
             </div>
             <div>
               <p className="text-sm text-zinc-200">
-                available today via the implexa claude plugin. direct API
+                available today via the Tukido claude plugin. direct API
                 access via waitlist for builders.
               </p>
               <p className="text-xs text-zinc-500 mt-1">
